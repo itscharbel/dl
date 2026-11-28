@@ -1,0 +1,1226 @@
+customer_id,gender,date_of_birth,city,contract_type,tenure_months,monthly_charge_usd,num_complaints,churn
+CUST-00052,M,2006-03-21,Kinshasa,Postpaid,11.0,37.16,1,Yes
+CUST-00523,F,1999-06-22,Kinshasa,Prepaid,9.0,24.93,0,No
+CUST-00180,M,1999-08-14,Addis Ababa,Postpaid,67.0,30.68,1,No
+CUST-01174,M,1997-02-10,Addis Ababa,Prepaid,59.0,44.44,1,No
+CUST-00938,F,1982-10-09,,Postpaid,18.0,32.15,2,No
+CUST-01153,M,1962-08-07,Kinshasa,Prepaid,36.0,16.64,4,Yes
+CUST-00206,M,1979-02-18,Kinshasa,Prepaid,69.0,28.71,1,No
+CUST-01091,F,2003-11-29,Kinshasa,Prepaid,2.0,,0,No
+CUST-00657,M,1987-12-31,Gonder,Prepaid,67.0,21.11,0,No
+CUST-01115,M,2008-01-23,Hawassa,Postpaid,49.0,29.58,1,Yes
+CUST-00035,M,1999-02-15,Goma,Prepaid,11.0,16.26,0,No
+CUST-00736,M,1995-04-29,Addis Ababa,Postpaid,61.0,31.38,0,No
+CUST-00064,F,2008-05-19,Addis Ababa,Prepaid,63.0,19.44,0,No
+CUST-00642,F,1970-06-08,Gondar,Postpaid,13.0,31.05,0,No
+CUST-00762,M,1992-02-04,Kinshasa,Postpaid,53.0,33.98,1,No
+CUST-00928,M,2003-04-03,Gondar,Postpaid,82.0,36.23,3,No
+CUST-00455,F,2007-10-10,Kinshasa,Postpaid,53.0,37.91,0,No
+CUST-00356,F,2002-12-18,Kisangani,Postpaid,70.0,30.83,2,No
+CUST-01074,F,1995-05-08,Bahir Dar,Prepaid,51.0,16.38,0,No
+CUST-00446,M,1969-12-12,Addis Ababa,Prepaid,47.0,21.84,0,Yes
+CUST-00351,M,1982-09-06,ADDIS ABABA,Prepaid,11.0,14.99,0,No
+CUST-00173,M,1951-07-05,Kinshasa,Postpaid,63.0,32.28,1,No
+CUST-00514,F,1986-01-31,Kinshasa,Prepaid,,16.82,2,No
+CUST-00628,M,1994-01-05,kinshasa,Postpaid,92.0,27.78,1,No
+CUST-00791,M,1985-05-28,Kinshasa ,Prepaid,67.0,23.63,1,No
+CUST-00791,M,1985-05-28,Kinshasa ,Prepaid,67.0,23.63,1,No
+CUST-00373,F,1992-11-25,,Postpaid,63.0,41.12,1,No
+CUST-00254,F,1978-05-04,Kinshasa,Post-paid,90.0,32.05,0,No
+CUST-01039, M,1963-11-15,goma,Prepaid,67.0,13.6,1,No
+CUST-00632,F,1961-03-21,Gondar,Prepaid,50.0,17.2,1,No
+CUST-00453,M,1997-12-09,Addis Ababa,Postpaid,73.0,30.52,1,No
+CUST-00545,F,1985-08-21,Kinshasa,Prepaid,6.0,17.22,1,Yes
+CUST-00526,M,1990-10-22,Lubumbashi,Prepaid,58.0,18.44,1,No
+CUST-00190,M,1991-10-13,Kinshasa,Prepaid,39.0,17.8,1,No
+CUST-00102,F,1998-08-21,Addis Ababa,Prepaid,7.0,24.99,0,No
+CUST-00735,F,1992-10-20,Kinshasa ,Postpaid,78.0,33.48,0,No
+CUST-00335,M,1980-12-23,Kinshasa,Prepaid,31.0,22.07,2,No
+CUST-00998,M,1999-04-01,Kinshasa,Prepaid,51.0,22.15,0,No
+CUST-00447,M,1981-10-17,Awassa,Prepaid,60.0,21.95,1,No
+CUST-00171,M,2006-05-24,KINSHASA,Prepaid,34.0,25.03,1,No
+CUST-00633,M,1991-06-12,Kinshasa,prepaid,66.0,16.13,1,No
+CUST-00370,M,1987-11-24,Bahir Dar,Postpaid,61.0,28.51,0,No
+CUST-00286,M,1999-01-12,Lubumbashi,Postpaid,95.0,34.15,1,No
+CUST-01034,F,1999-08-02,Bahir Dar,Prepaid,63.0,16.88,0,Yes
+CUST-00573,F,1994-10-19,Goma,Prepaid,71.0,17.75,0,No
+CUST-00028,M,1982-11-03,Kinshasa,Prepaid,7.0,16.54,0,Yes
+CUST-00427,M,2000-09-08,Kinshasa,Prepaid,46.0,13.49,0,No
+CUST-01200,F,1966-01-26,addis ababa,Prepaid,42.0,17.41,2,No
+CUST-00279,M,2007-10-23,Bahir Dar,Postpaid,37.0,29.56,0,No
+CUST-01111,F,1997-03-17,Kinshasa,Postpaid,92.0,28.81,0,No
+CUST-00666,F,1988-02-18,Addis Ababa,Prepaid,32.0,16.53,1,No
+CUST-00962,M,1996-02-26,Goma,Prepaid,11.0,17.83,1,No
+CUST-00651, M,2005-06-02,Lubumbashi,Post-paid,7.0,31.41,2,Yes
+CUST-00681,M,1984-10-02,Kinshasa,Prepaid,61.0,,1,No
+CUST-00499,F,1987-02-19,Lubumbashi,Prepaid,34.0,14.71,2,No
+CUST-00114,M,1980-04-09,Addis Ababa,Prepaid,5.0,17.15,1,No
+CUST-00129,M,1992-11-15,kinshasa,Postpaid,26.0,27.82,0,No
+CUST-00653,M,1989-07-08,Addis Ababa,Prepaid,41.0,17.76,0,No
+CUST-00674,F,1958-10-12,Addis Ababa,Postpaid,78.0,25.43,1,No
+CUST-00047,F,2006-10-23,Lubumbashi,Prepaid,48.0,16.92,1,No
+CUST-01150,M,1977-04-09,Bahirdar,Postpaid,77.0,28.07,3,No
+CUST-01189,F,1978-11-07,Kinshasa,Postpaid,57.0,31.79,1,No
+CUST-00397,M,1996-06-06,Gondar,Prepaid,,21.81,3,Yes
+CUST-00510,M,2002-07-23,Kinshasa,Prepaid,25.0,15.96,0,No
+CUST-00798,M,1986-02-02,Kinshasa,Prepaid,8.0,17.57,1,Yes
+CUST-00456,M,1986-05-03,Kinshasa,Postpaid,7.0,33.45,0,No
+CUST-01134,M,1991-10-26,Addis Ababa,Prepaid,2.0,19.29,1,No
+CUST-00644,f,1983-06-29,Kinshasa,Prepaid,36.0,17.83,0,No
+CUST-00661,F,1982-11-19,Kinshasa,Prepaid,69.0,14.12,0,No
+CUST-00725,M,1988-10-28,Kinshasa,Prepaid,34.0,20.78,2,No
+CUST-00925,M,1984-03-20,Kinshasa,Prepaid,48.0,15.96,1,No
+CUST-00621,F,1970-03-28,Addis Ababa,Prepaid,30.0,13.83,1,No
+CUST-00221,F,1995-07-26,Lubumbashi,Postpaid,9.0,30.01,3,Yes
+CUST-00409,M,1988-12-07,Kinshasa,Prepaid,7.0,15.46,0,No
+CUST-00922,m,1977-09-25,Gondar,Pre-paid,62.0,18.57,2,No
+CUST-00285,F,1993-06-09,Addis Ababa,Prepaid,38.0,15.42,0,No
+CUST-00879,M,2004-08-23,Addis Ababa,Prepaid,50.0,19.95,0,No
+CUST-00368,M,1972-01-05,Addis Ababa,Prepaid,51.0,18.97,3,No
+CUST-01175,M,1972-07-01,Kisangani,Prepaid,25.0,18.95,1,No
+CUST-00431,M,1970-11-09,bahir dar,Prepaid,18.0,18.39,1,Yes
+CUST-00759,F,1982-09-25,Kinshasa,Postpaid,52.0,40.11,0,No
+CUST-00061,M,1983-08-22,Addis Ababa,Postpaid,32.0,40.12,0,No
+CUST-00229,F,1949-09-11,,Prepaid,53.0,20.79,1,No
+CUST-00826,M,1972-12-27,Kinshasa,Postpaid,91.0,33.15,0,No
+CUST-00362,F,1985-04-20,Kinshasa,Postpaid,63.0,46.28,1,No
+CUST-00650,F,1985-01-15,Kinshasa,Prepaid,37.0,12.78,0,No
+CUST-00542,M,1978-09-02,Addis Ababa,PREPAID,53.0,18.91,1,No
+CUST-01179,M,1991-06-20,Kinshasa,Postpaid,64.0,40.11,1,No
+CUST-01106,M,1990-05-30,,Prepaid,1.0,17.71,0,Yes
+CUST-00111,M,1987-11-10,Goma,Prepaid,3.0,26.51,0,No
+CUST-00529,M,2001-11-21,Addis Ababa,Prepaid,56.0,25.97,0,No
+CUST-00627,M,1984-09-21,Addis Ababa,Prepaid,31.0,18.91,1,No
+CUST-00464,M,1977-12-25,Lubumbashi,Prepaid,61.0,19.9,0,No
+CUST-01170,F,1999-05-08,Kinshasa,Prepaid,18.0,18.2,0,No
+CUST-00290,M,2007-09-08,Kinshasa,Prepaid,-7.0,15.58,1,No
+CUST-00010,M,1967-05-17,Goma,Postpaid,91.0,28.75,1,No
+CUST-00817,M,1968-05-22,Bahir Dar,Prepaid,46.0,11.94,1,No
+CUST-00054,F,1976-12-28,Addis Ababa,Postpaid,68.0,35.32,0,No
+CUST-01016,M,1985-06-15,kinshasa,Prepaid,18.0,,1,No
+CUST-00768,F,1995-06-17,Kinshasa,Prepaid,15.0,21.99,0,No
+CUST-00398,M,2007-06-14,Kinshasa,Prepaid,59.0,31.29,3,No
+CUST-01126,F,1998-03-09,Addis Ababa,Prepaid,18.0,26.23,0,No
+CUST-00263,M,1990-02-25,Lubumbashi,Prepaid,,22.08,0,No
+CUST-00041,,1991-08-20,Goma,Postpaid,93.0,32.14,0,No
+CUST-00110,F,1961-02-07,Bahir Dar,Prepaid,26.0,22.15,2,No
+CUST-00610,M,1990-04-09,Goma,Postpaid,89.0,33.08,0,No
+CUST-00846, M,1983-11-24,Bahir Dar,Prepaid,34.0,15.86,1,No
+CUST-01066,Male,1978-01-25,Hawassa,Postpaid,76.0,33.39,0,No
+CUST-01084,F,1962-10-25,Gondar,Prepaid,45.0,12.04,0,No
+CUST-00084,F,1968-12-10,Kinshasa,Prepaid,38.0,18.69,1,No
+CUST-00565,M,1973-04-26,Addis Ababa,Prepaid,5.0,21.51,1,Yes
+CUST-00867,M,1981-08-09,Gondar,Prepaid,62.0,15.18,0,No
+CUST-00408,M,1980-04-22,Gonder,Postpaid,70.0,26.86,0,No
+CUST-00099,F,2008-02-22,Kinshasa,Postpaid,90.0,42.52,0,No
+CUST-00634,M,2007-11-03,Lubumbashi,Prepaid,56.0,14.07,1,No
+CUST-01098,M,1997-09-18,Gondar,Postpaid,81.0,23.58,2,Yes
+CUST-00375,M,2006-02-15,Kinshasa,POSTPAID,31.0,33.57,0,No
+CUST-00271,F,1993-11-17,Kinshasa,Prepaid,1.0,19.47,1,No
+CUST-00337,F,2008-03-27,Kinshasa,Prepaid,23.0,35.43,1,No
+CUST-00999,M,1988-01-19,Hawassa,Prepaid,56.0,46.38,0,No
+CUST-00152,F ,2004-04-12,Bahir Dar,Prepaid,44.0,27.4,0,No
+CUST-00512,M,1980-03-16,Gondar,Prepaid,65.0,20.16,0,No
+CUST-00929,M,1988-03-07,Addis Ababa,Prepaid,14.0,,0,No
+CUST-00620,F,1997-07-26,Kinshasa,Prepaid,33.0,19.32,1,No
+CUST-01094,M,1995-04-12,Kinshasa,Prepaid,60.0,23.39,0,No
+CUST-00319,M,1969-01-03,Kinshasa,Prepaid,39.0,17.34,0,No
+CUST-00232,F,1975-10-22,Lubumbashi,PREPAID,53.0,15.63,0,No
+CUST-00253,F,1976-04-10,goma,Postpaid,29.0,,0,No
+CUST-00858,M,1964-05-05,Bahirdar,Prepaid,52.0,33.83,0,No
+CUST-01122,M,2004-01-24,Kinshasa,Postpaid,58.0,37.63,0,No
+CUST-00055,Male,1979-05-16,Addis Ababa,Prepaid,64.0,11.02,1,No
+CUST-00380,F,2007-11-14,Addis Ababa,Prepaid,11.0,17.81,0,No
+CUST-00432,Female,2007-07-09,addis ababa,Prepaid,28.0,29.68,3,No
+CUST-00142,F,1961-10-14,Kisangani,Prepaid,,14.1,0,No
+CUST-00811,M,1973-11-10,Kinshasa,Prepaid,18.0,,1,No
+CUST-00098,M,1994-11-23,Kinshasa,Prepaid,42.0,18.87,0,Yes
+CUST-00757,F,,Lubumbashi,Prepaid,38.0,18.73,0,No
+CUST-00985,F,2007-07-30,,Prepaid,14.0,25.13,1,No
+CUST-00572,F,2007-12-29,Gondar,Prepaid,44.0,19.59,0,No
+CUST-00433,Female,1989-09-09,Addis Ababa,Prepaid,13.0,17.07,1,No
+CUST-00524,F,1990-12-10,Addis Ababa,Prepaid,58.0,14.15,3,No
+CUST-00013,F,2008-06-25,Addis Ababa,Prepaid,30.0,30.7,1,No
+CUST-00686,Male,2008-04-21,Lubumbashi,Prepaid,22.0,28.7,3,Yes
+CUST-00818,M,1975-03-11,Kisangani,Prepaid,,26.6,0,No
+CUST-00147,M,,Lubumbashi,Postpaid,49.0,34.28,0,No
+CUST-00680,F,2001-06-13,Lubumbashi,Prepaid,51.0,18.13,0,No
+CUST-01136,F,1975-04-18,Lubumbashi,postpaid,16.0,28.46,1,No
+CUST-00014,male,,Gondar,Prepaid,33.0,14.92,2,No
+CUST-00618,M,1990-03-06,lubumbashi,PREPAID,64.0,19.9,0,No
+CUST-00552,M,1989-08-29,Kinshasa,Postpaid,62.0,30.96,0,No
+CUST-00889,F,1989-10-02,Kinshasa,Prepaid,35.0,11.24,1,No
+CUST-00699,M,1991-04-02,Addis Ababa,Prepaid,32.0,22.81,1,No
+CUST-00021,M,1976-03-23,Addis Ababa,Prepaid,57.0,21.49,0,No
+CUST-00896,M,1991-03-12,Bahir Dar,Postpaid,26.0,32.4,2,No
+CUST-00352,M,1966-02-03,Kinshasa,Postpaid,70.0,36.52,3,No
+CUST-00875,M,1985-11-03,Addis Ababa,Prepaid,5.0,18.05,1,No
+CUST-00307,F,1989-12-10,Lubumbashi,Postpaid,12.0,34.23,2,No
+CUST-00825,M,2008-06-14,Gondar,Prepaid,18.0,9999.0,0,No
+CUST-00400,M,1991-12-22,goma,Postpaid,12.0,31.94,0,No
+CUST-00205,M,1987-09-20,Kinshasa,Prepaid,20.0,15.48,0,No
+CUST-01172,m,2008-02-23,Addis Ababa,Prepaid,20.0,13.1,0,No
+CUST-00678,M,2002-08-29,Kisangani,Prepaid,71.0,16.68,4,No
+CUST-01196,F,1997-01-20,Kinshasa ,Postpaid,47.0,32.38,0,No
+CUST-00018,F,1984-03-22,KINSHASA,Prepaid,57.0,22.25,2,No
+CUST-00390,M,1954-11-26,Gondar,Prepaid,33.0,17.91,1,Yes
+CUST-00881,M,1988-02-01,Lubumbashi,Prepaid,42.0,22.61,0,No
+CUST-00504,F,1989-01-31,Kisangani,Postpaid,7.0,51.48,1,No
+CUST-00535,F,1976-09-05,Kinshasa,Prepaid,68.0,18.63,2,No
+CUST-00273,M,1963-12-04,Kinshasa,Prepaid,48.0,14.17,1,No
+CUST-00116,F,1972-03-20,Gondar,Postpaid,66.0,34.08,0,No
+CUST-00208,M,1975-10-10,Addis Ababa,Prepaid,14.0,13.99,2,No
+CUST-00493,male,2000-08-27,Addis Ababa,Prepaid,29.0,17.24,0,No
+CUST-00717,F,2001-10-02,Addis Ababa,Prepaid,71.0,16.35,4,No
+CUST-00993,F,,Addis Ababa,Postpaid,16.0,23.54,0,No
+CUST-00976,F,2001-11-11,Addis Ababa,Prepaid,33.0,13.92,0,Yes
+CUST-00141,,1992-05-10,Goma,Prepaid,53.0,10.4,3,Yes
+CUST-00887,M,1998-07-26,Lubumbashi,Prepaid,19.0,21.98,3,No
+CUST-00264,M,2008-06-27,kinshasa,Prepaid,47.0,17.0,0,Yes
+CUST-01160,M,2019-03-15,Addis Ababa,Prepaid,9.0,23.99,2,No
+CUST-00419,F,1982-12-10,KINSHASA,Prepaid,13.0,21.63,2,No
+CUST-00566,M,1976-11-23,Addis Ababa,Prepaid,39.0,19.67,1,No
+CUST-00485,M,1985-02-05,Kinshasa,Prepaid,48.0,19.34,0,No
+CUST-01171,M,2007-06-14,Lubumbashi,Postpaid,70.0,38.09,2,No
+CUST-00557,M,1990-09-30,Kinshasa,Prepaid,3.0,,1,Yes
+CUST-00748,F,1976-07-26,Goma,Prepaid,16.0,11.46,1,No
+CUST-00359,F,2006-07-12,kisangani,PREPAID,46.0,26.74,2,No
+CUST-00109, M,1989-08-27,Kinshasa,Prepaid,62.0,13.95,1,No
+CUST-00672,M,1994-03-01,Addis Ababa,Postpaid,73.0,36.12,0,No
+CUST-00158,M,2008-02-10,Addis Ababa,Prepaid,19.0,13.99,2,Yes
+CUST-01113,M,1999-04-14,Addis Ababa,Postpaid,64.0,38.1,1,No
+CUST-00100,M,1977-02-26,Hawassa,Prepaid,6.0,16.0,1,Yes
+CUST-00217,F,1949-04-02,Kinshasa,Prepaid,57.0,11.43,0,No
+CUST-00586,F,1987-01-21,Addis Ababa,Prepaid,61.0,15.4,1,No
+CUST-00386,female,1980-01-24,Hawassa,Prepaid,35.0,15.9,0,Yes
+CUST-00421,M,1972-01-29,ADDIS ABABA,Prepaid,11.0,13.37,2,No
+CUST-00413,F,2008-05-14,Kinshasa,Prepaid,70.0,15.97,3,No
+CUST-00707,M,1942-10-07,Addis Ababa,Prepaid,11.0,16.45,0,No
+CUST-00942,M,1993-06-26,Gondar,Postpaid,48.0,27.88,0,No
+CUST-00558,F,1968-09-29,Kisangani,Prepaid,,,0,No
+CUST-00794,M,2007-09-12,Kinshasa,Prepaid,30.0,17.72,0,No
+CUST-00306,M,1971-11-12,Goma,Prepaid,52.0,14.11,1,No
+CUST-00914,Female,,Hawassa,Prepaid,,24.02,0,Yes
+CUST-00663,F,2008-03-10,Kinshasa,Prepaid,65.0,12.83,4,No
+CUST-00991,male,,Addis Ababa,Prepaid,17.0,,0,No
+CUST-00364,F,1985-03-16,Kinshasa,PREPAID,12.0,20.99,0,No
+CUST-00024,F,2000-03-12,Bahir Dar,Prepaid,28.0,,2,No
+CUST-01040,F,1965-11-05,Kinshasa,Prepaid,6.0,14.97,3,Yes
+CUST-00265,F,1984-06-26,Bahir Dar,Prepaid,47.0,14.73,3,No
+CUST-00756,F,2004-04-02,,Prepaid,55.0,18.29,2,No
+CUST-01123,M,1995-11-18,Gondar,Prepaid,56.0,16.93,0,No
+CUST-00187,F,1998-11-03,Lubumbashi,Prepaid,70.0,18.17,2,No
+CUST-00563,M,1995-06-21,Gondar,Prepaid,1.0,21.85,1,Yes
+CUST-00863,M,1996-03-29,Addis Ababa,Prepaid,30.0,20.92,1,Yes
+CUST-00948,F,1998-03-15,Gondar,PREPAID,4.0,30.4,1,Yes
+CUST-00124,F,2008-01-07,Lubumbashi,Prepaid,27.0,14.38,0,No
+CUST-00639,F,1998-11-05,Addis Ababa,Prepaid,29.0,13.39,1,No
+CUST-00903,F,1983-09-19,Kinshasa,Prepaid,53.0,15.49,0,No
+CUST-01051,F,2008-03-18,,Prepaid,48.0,31.68,1,No
+CUST-00769,M,1995-02-28,Kinshasa,Prepaid,,24.47,1,No
+CUST-00587,M,2000-05-16,Kinshasa,Prepaid,54.0,17.93,0,No
+CUST-01139,F,1986-10-05,Kinshasa,prepaid,28.0,36.44,3,No
+CUST-01076,M,1966-07-02,Lubumbashi,Prepaid,,21.04,1,No
+CUST-00148,M,1985-05-17,kisangani,Prepaid,10.0,17.58,0,No
+CUST-00934,F,1988-12-10,Addis Ababa,prepaid,66.0,27.27,0,No
+CUST-00494,F,1973-04-28,Lubumbashi,Prepaid,56.0,19.21,1,No
+CUST-00225,M,2008-06-13,Kinshasa,Prepaid,29.0,22.71,2,No
+CUST-00832,M,2007-09-05,ADDIS ABABA,Prepaid,55.0,20.33,0,No
+CUST-00071,F,2002-07-30,Kinshasa,Prepaid,43.0,,2,No
+CUST-00692,F,1976-12-20,Bahirdar,Postpaid,13.0,29.45,1,No
+CUST-00281,M,2007-07-31,,postpaid,83.0,38.18,2,No
+CUST-00172,F,1983-02-02,Kisangani,Prepaid,1.0,19.86,3,Yes
+CUST-00749,M,1998-05-05,Addis Ababa,Postpaid,39.0,33.26,2,No
+CUST-00169,M,2003-11-29,Lubumbashi,Prepaid,39.0,20.8,1,No
+CUST-00892,F,1985-10-07,Hawassa,Postpaid,31.0,38.49,0,No
+CUST-00284,M,1990-01-31,Kinshasa,Prepaid,72.0,13.25,4,No
+CUST-01053,M,1980-01-31,kinshasa,Prepaid,10.0,11.65,1,No
+CUST-00126,F ,1966-04-11,Kisangani,Prepaid,5.0,17.7,0,No
+CUST-01156,F,1994-09-21,Kinshasa,Postpaid,69.0,32.77,1,No
+CUST-01197,M,1972-09-07,Kinshasa,Postpaid,29.0,34.19,0,No
+CUST-00165,M,1998-02-14,Addis Ababa,Pre-paid,35.0,,2,No
+CUST-01029,male,1981-05-15,Addis Ababa,Postpaid,54.0,35.92,0,No
+CUST-01154,F,2000-03-25,Kinshasa,Prepaid,52.0,23.71,1,No
+CUST-00532,M,1996-08-20,Addis Ababa,Prepaid,70.0,,2,No
+CUST-00841, M,1977-01-19,Kinshasa,Postpaid,,39.06,1,No
+CUST-00043,M,1981-05-14,ADDIS ABABA,Prepaid,27.0,27.18,0,No
+CUST-00782, M,1998-01-06,Bahir Dar,Prepaid,6.0,14.73,0,No
+CUST-00919,M,1962-02-07,Lubumbachi,Prepaid,42.0,26.28,1,No
+CUST-00689,F,1970-06-24,Addis Ababa,PREPAID,19.0,20.07,1,No
+CUST-00579,M,1981-03-28,Gondar,Prepaid,21.0,22.19,1,Yes
+CUST-00133,Female,1969-10-14,Addis Ababa,PREPAID,39.0,16.62,2,No
+CUST-01015,F ,1975-10-20,Lubumbashi,Prepaid,14.0,16.55,0,No
+CUST-00468,M,2008-02-21,Hawassa,Prepaid,,22.22,0,No
+CUST-00039,M,1976-03-06,Kinshasa,Prepaid,56.0,16.58,1,No
+CUST-00964,M,1984-02-07,kinshasa,Prepaid,,13.56,0,No
+CUST-00457, M,1985-08-04,Hawassa,Prepaid,48.0,13.72,0,No
+CUST-01043,M,1978-03-15,Addis-Ababa,Pre-paid,10.0,15.68,0,No
+CUST-00509,,2000-09-30,Kisangani,Postpaid,93.0,42.96,2,No
+CUST-00167,male,1987-05-18,Gondar,Prepaid,49.0,17.91,0,No
+CUST-00541, M,1976-10-02,Hawassa,Postpaid,66.0,32.29,2,No
+CUST-00072,M,1985-11-11,Lubumbashi,Postpaid,14.0,34.51,0,No
+CUST-00907,F,2007-11-22,Kisangani,Prepaid,1.0,20.51,1,No
+CUST-00906,F,1977-09-17,addis ababa,Pre-paid,19.0,16.97,0,No
+CUST-00164,M,1987-09-07,Kinshasa,Prepaid,55.0,14.11,1,No
+CUST-00994,,1980-09-24,Kinshasa,Prepaid,20.0,13.14,2,No
+CUST-00927,M,1989-11-07,Kinshasa ,Prepaid,19.0,30.41,1,No
+CUST-00005,M,1998-08-11,Kinshasa,Postpaid,52.0,30.31,1,No
+CUST-00340,male,,Bahir Dar,Prepaid,14.0,24.23,3,No
+CUST-00695,M,1988-12-11,Bahir Dar,Prepaid,10.0,16.15,0,No
+CUST-00715,,1973-04-16,Addis Ababa,Prepaid,40.0,13.48,1,No
+CUST-00378,F,2003-08-15,Goma,Prepaid,41.0,19.37,1,No
+CUST-00448,F,1994-12-12,Addis Ababa,Prepaid,8.0,23.52,1,Yes
+CUST-00652,F,2003-03-12,Bahir Dar,Prepaid,34.0,22.16,0,No
+CUST-01054,Female,1982-11-07,Kinshasa,Prepaid,33.0,14.79,0,No
+CUST-00501,F,1967-08-23,Addis Ababa,Prepaid,72.0,12.31,3,No
+CUST-00805,M,1998-10-08,Kinshasa,Postpaid,88.0,46.51,2,No
+CUST-01078,M,1993-06-19,Goma,Postpaid,54.0,34.7,1,No
+CUST-00095,M,1979-07-29,Lubumbashi,Postpaid,14.0,38.08,1,No
+CUST-00096,M,1999-11-26,Addis Ababa,Prepaid,3.0,13.79,1,No
+CUST-00309,M,1994-04-18,Kinshasa,Prepaid,51.0,10.73,0,No
+CUST-00747,M,1996-03-01,Lubumbashi,Postpaid,76.0,34.74,2,No
+CUST-00490,M,1993-02-23,Addis Ababa,Prepaid,54.0,15.4,0,Yes
+CUST-00603,M,1998-07-10,Bahir Dar,Prepaid,63.0,23.69,0,No
+CUST-00059,F,1997-07-24,Kinshasa,prepaid,67.0,25.16,0,No
+CUST-00661,F,1982-11-19,Kinshasa,Prepaid,69.0,14.12,0,No
+CUST-00326,M,1990-04-30,ADDIS ABABA,Postpaid,89.0,47.39,1,No
+CUST-00518,F,1981-02-25,Addis Ababa,POSTPAID,54.0,42.94,2,No
+CUST-00025,male,1986-11-27,Addis Ababa,Postpaid,28.0,43.62,0,No
+CUST-01055,F,1990-06-19,Kinshasa,Postpaid,13.0,34.43,0,Yes
+CUST-00245,M,1995-01-24,Addis Ababa,Prepaid,40.0,15.6,4,Yes
+CUST-00026,F,1984-05-11,Kinshasa,Postpaid,81.0,36.96,2,No
+CUST-00223,M,1997-12-10,Addis Ababa,Prepaid,50.0,17.75,0,No
+CUST-00604,F,1998-12-30,Addis Ababa,Post-paid,92.0,53.33,0,No
+CUST-00106,F,1998-05-22,Addis Ababa,Prepaid,36.0,23.2,0,No
+CUST-01087,F,1989-10-05,Addis Ababa,Pre-paid,68.0,14.25,0,No
+CUST-00131,F,1968-10-13,Kinshasa,Prepaid,28.0,12.34,1,No
+CUST-00154,M,1987-05-17,Addis Ababa,Postpaid,15.0,32.97,2,No
+CUST-01080,F,1976-11-24,Lubumbashi,Prepaid,44.0,24.0,1,No
+CUST-01144,M,2001-10-07,Gondar,Prepaid,8.0,19.78,0,Yes
+CUST-00871,F,1993-05-10,Addis-Ababa,Postpaid,25.0,30.7,0,No
+CUST-00770,M,,ADDIS ABABA,Prepaid,64.0,12.17,1,No
+CUST-00076,,1970-04-02,Kinshasa,Prepaid,4.0,18.61,1,No
+CUST-01112,m,1977-07-26,Goma,Prepaid,37.0,14.84,1,No
+CUST-01071,F,1982-06-22,Bahir Dar,Prepaid,55.0,16.66,1,No
+CUST-00923,M,2007-07-06,Addis Ababa,Prepaid,7.0,14.68,1,No
+CUST-00317,m,1991-03-25,Lubumbashi,Prepaid,64.0,12.52,2,No
+CUST-00986,M,1973-11-23,Bahir Dar,Prepaid,22.0,15.28,1,No
+CUST-00743,M,1967-11-10,Gondar,Postpaid,36.0,34.0,1,No
+CUST-00200,M,2001-03-31,Lubumbashi,Postpaid,37.0,44.64,1,No
+CUST-00862,,1991-02-16,Addis Ababa,Prepaid,41.0,18.21,2,No
+CUST-00135,f,1968-11-12,Addis Ababa,postpaid,63.0,32.89,0,No
+CUST-00327,M,1984-07-15,Gondar,Postpaid,9.0,,0,No
+CUST-00260,M,2002-04-03,Addis Ababa,Prepaid,42.0,21.14,0,No
+CUST-00973,M,1983-01-01,Kinshasa,Postpaid,54.0,33.82,1,No
+CUST-00004,F,1979-09-03,Addis Ababa,Postpaid,14.0,50.45,0,No
+CUST-00849,M,2007-09-03,Kinshasa,Post-paid,46.0,35.93,0,No
+CUST-00211,F,1985-12-20,Addis Ababa,Postpaid,73.0,31.19,0,No
+CUST-00197,F,1990-11-01,Addis Ababa,Prepaid,23.0,17.66,3,No
+CUST-01193,M,2000-06-22,Bahir Dar,Postpaid,44.0,38.34,0,No
+CUST-00537,F,1982-10-27,Kisangani,Prepaid,61.0,17.39,1,No
+CUST-00592,M,1970-07-09,goma,Postpaid,33.0,31.78,2,No
+CUST-00027,M,1991-05-18,Goma,Prepaid,42.0,43.78,1,Yes
+CUST-01090,M,,Goma,Prepaid,,27.76,1,No
+CUST-00902,M,1985-04-19,Kinshasa,Prepaid,71.0,24.24,0,No
+CUST-01131,F,1990-05-26,Hawassa,Prepaid,6.0,35.62,3,Yes
+CUST-00595,Female,1980-07-26,Kinshasa,Prepaid,6.0,17.35,0,No
+CUST-00062,M,1985-11-01,Goma,Prepaid,24.0,18.13,1,Yes
+CUST-00723,M,1990-05-22,Kinshasa,Prepaid,5.0,17.21,3,Yes
+CUST-01032,F,,Addis Ababa,Prepaid,21.0,20.68,0,Yes
+CUST-00984,M,1996-05-08,Goma,Prepaid,72.0,14.13,2,No
+CUST-00682,F,2008-04-28,Kinshasa,Prepaid,21.0,27.96,1,No
+CUST-00638,m,,Addis Ababa,Prepaid,55.0,34.56,2,No
+CUST-00780,M,1983-05-24,Gondar,Prepaid,57.0,16.21,2,No
+CUST-00598,M,1981-04-11,Addis Ababa,Prepaid,37.0,12.98,1,No
+CUST-00574,F,1977-11-15,Addis Ababa,Postpaid,75.0,29.64,0,No
+CUST-00458,F,1965-03-12,Goma,Prepaid,4.0,10.74,2,Yes
+CUST-00926,M,2007-07-05,Kinshasa,POSTPAID,16.0,34.11,0,No
+CUST-00886,M,1995-12-03,Lubumbashi,Prepaid,57.0,13.78,0,No
+CUST-00009,M,2001-09-05,Kinshasa,Prepaid,54.0,27.15,0,No
+CUST-00979,M,1984-02-23,,Prepaid,66.0,41.52,0,No
+CUST-00667,F,2008-03-14,Gondar,Prepaid,17.0,23.58,0,Yes
+CUST-01173,M,1991-07-08,Kinshasa,Prepaid,42.0,20.01,0,No
+CUST-00649,M,1992-03-10,ADDIS ABABA,Postpaid,45.0,32.07,1,No
+CUST-00658,M,1999-05-16,Kinshasa,Prepaid,38.0,20.35,2,No
+CUST-00820,M,2001-03-27,Kinshasa,Prepaid,59.0,22.12,2,Yes
+CUST-01118,F,2004-07-08,Addis Ababa,Prepaid,32.0,11.53,2,Yes
+CUST-00075,M,1989-12-19,Kinshasa,Prepaid,6.0,21.3,0,No
+CUST-00564,M,1995-07-28,Addis Ababa,Prepaid,37.0,18.16,1,No
+CUST-01020,M,1983-12-01,Goma,Postpaid,80.0,41.28,1,No
+CUST-00058,F,1990-03-23,Addis Ababa,Prepaid,12.0,30.42,0,No
+CUST-01028,M,2002-09-30,Lubumbashi,Postpaid,66.0,27.87,0,No
+CUST-00479,F,1980-07-22,Addis Ababa,Prepaid,59.0,18.41,0,No
+CUST-00298,F,1992-03-09,Gondar,Prepaid,59.0,14.21,1,No
+CUST-00955,F,1984-07-02,Hawassa,Prepaid,1.0,25.64,0,No
+CUST-00218,F,,KINSHASA,Postpaid,60.0,26.56,0,No
+CUST-00713,F,1997-10-02,Gonder,Prepaid,31.0,24.45,1,No
+CUST-00669,F,1989-03-31,Kinshasa,Postpaid,64.0,31.38,0,No
+CUST-00345,m,2005-11-04,Addis Ababa,Prepaid,28.0,23.81,0,No
+CUST-00714,F,1975-11-21,Bahir Dar,Prepaid,10.0,27.24,5,Yes
+CUST-00080,F,1953-11-29,Addis Ababa,Postpaid,24.0,22.51,1,No
+CUST-00940,F,1954-02-28,Kinshasa,Prepaid,64.0,12.76,2,No
+CUST-00755,F,2006-08-17,Addis Ababa,Prepaid,29.0,11.91,1,Yes
+CUST-01041,M,1983-09-20,Kinshasa,Prepaid,58.0,9.83,1,No
+CUST-00703,F,1965-05-16,Kinshasa,Postpaid,14.0,26.56,2,No
+CUST-00869,M,1979-05-15,Kinshasa,Postpaid,17.0,29.58,0,No
+CUST-00958,M,1977-02-24,Kisangani,Prepaid,13.0,24.17,1,Yes
+CUST-00267,male,2002-06-23,,Postpaid,85.0,35.03,1,No
+CUST-00007,F,1993-02-04,Addis Ababa,Prepaid,13.0,14.89,1,No
+CUST-00756,F,2004-04-02,,Prepaid,55.0,18.29,2,No
+CUST-00123,M,1986-04-18,Kinshasa,Prepaid,53.0,20.45,0,No
+CUST-01050,M,1987-02-18,Kinshasa ,Postpaid,66.0,21.89,0,No
+CUST-00139,F,1979-08-13,Addis Ababa,Prepaid,20.0,37.08,0,No
+CUST-00164,M,1987-09-07,Kinshasa,Prepaid,55.0,14.11,1,No
+CUST-00734,F,1968-03-29,Lubumbashi,Prepaid,12.0,11.82,2,No
+CUST-00549,M,1985-12-02,Addis Ababa,Postpaid,76.0,30.21,1,No
+CUST-01073,F,,Goma,Prepaid,22.0,11.91,1,No
+CUST-00044,M,2000-07-19,Lubumbashi,Prepaid,3.0,20.6,1,Yes
+CUST-00779,F,1988-01-24,Addis Ababa,Prepaid,30.0,28.07,0,No
+CUST-01057,F,1984-08-25,Bahir Dar,Postpaid,95.0,41.08,1,No
+CUST-00320,M,1985-02-21,Hawassa,Prepaid,35.0,23.85,0,No
+CUST-00801,F,1979-09-27,,Postpaid,,39.97,1,No
+CUST-00796,F,1987-08-01,Lubumbashi,Prepaid,32.0,25.48,0,No
+CUST-00452,M,2004-06-10,Bahirdar,Prepaid,18.0,16.26,2,No
+CUST-00295,M,1984-09-23,Gondar,Postpaid,55.0,27.74,2,No
+CUST-00588,F,1963-04-13,Lubumbashi,Prepaid,42.0,15.44,1,No
+CUST-00559,F,2006-02-26,Addis Ababa,Prepaid,64.0,20.65,1,No
+CUST-01021,M,2001-08-25,Bahir Dar,Postpaid,87.0,34.91,0,No
+CUST-00507,M,2007-07-06,Lubumbachi,Postpaid,64.0,27.83,0,No
+CUST-00020,M,2008-01-26,Addis Ababa,Postpaid,73.0,33.17,1,No
+CUST-00519,F,,Kinshasa,Prepaid,69.0,32.17,1,No
+CUST-00474,M,2002-03-15,Kinshasa,Prepaid,34.0,,0,No
+CUST-00675,F,1974-08-29,Addis Ababa,Postpaid,20.0,42.93,0,No
+CUST-00700,m,1969-10-28,Kinshasa,Prepaid,55.0,10.35,2,No
+CUST-01056,F,1966-06-02,Addis Ababa,Post-paid,20.0,30.12,0,No
+CUST-00410,,1976-08-12,Hawassa,Prepaid,61.0,14.85,0,No
+CUST-01102,F,,Lubumbashi,Prepaid,35.0,36.77,1,No
+CUST-00138,F,1979-04-26,Goma,Prepaid,61.0,12.92,1,Yes
+CUST-01038,M,1983-11-03,Lubumbashi,prepaid,61.0,12.96,1,No
+CUST-00527,M,1988-08-06,Hawassa,Prepaid,68.0,15.81,3,Yes
+CUST-00186,M,,Addis Ababa,Prepaid,18.0,13.77,0,No
+CUST-00972,M,2004-03-03,Kinshasa,Prepaid,22.0,19.57,2,No
+CUST-01141,M,2001-05-17,Lubumbashi,Postpaid,52.0,40.3,0,No
+CUST-01158,M,1987-03-02,Kinshasa,Postpaid,6.0,31.87,1,No
+CUST-00873,M,2008-01-10,Hawassa,Prepaid,58.0,23.49,0,No
+CUST-01169,M,1998-01-15,Gondar,POSTPAID,52.0,38.9,1,No
+CUST-00508,,2008-01-31,Gondar,Prepaid,70.0,,0,No
+CUST-00328,M,1963-01-10,Kisangani,Prepaid,11.0,28.9,0,No
+CUST-00318,F,1999-10-18,Addis Ababa,Postpaid,59.0,31.74,0,No
+CUST-00838,M,2008-03-28,Hawassa,Prepaid,36.0,15.71,1,No
+CUST-00975,M,1963-09-15,Lubumbashi,Prepaid,18.0,22.06,2,No
+CUST-00722,M,1985-08-13,Goma,Prepaid,44.0,13.06,1,No
+CUST-00732,F,1981-12-14,Kinshasa,Postpaid,42.0,35.21,1,No
+CUST-00800,F,1990-02-03,Addis Ababa,Postpaid,65.0,25.57,0,No
+CUST-00472,F ,1982-12-29,goma,Prepaid,3.0,15.46,4,Yes
+CUST-00484,M,2007-04-10,Lubumbashi,Prepaid,53.0,24.49,0,No
+CUST-00786,F,1974-05-11,Lubumbashi,Prepaid,9.0,15.44,1,Yes
+CUST-00149,M,1991-04-01,,Prepaid,4.0,34.23,1,No
+CUST-00489,F,1969-05-23,Addis Ababa,Prepaid,14.0,31.38,3,Yes
+CUST-01000,F,1976-05-03,Kinshasa,Prepaid,4.0,,0,No
+CUST-00709,F,1999-01-17,Goma,Prepaid,67.0,20.58,2,No
+CUST-01185,M,1977-07-28,Kinshasa,Postpaid,77.0,50.04,2,No
+CUST-01167,M,1998-05-15,Gondar,Postpaid,,28.65,0,No
+CUST-00366,M,1968-12-28,Lubumbashi,Postpaid,46.0,32.6,0,No
+CUST-00913,M,1991-10-04,Bahir Dar,Prepaid,27.0,22.24,1,No
+CUST-00531,F,1990-07-10,Addis Ababa,Pre-paid,32.0,11.7,2,No
+CUST-00821,F,1986-07-05,Kinshasa,Prepaid,62.0,12.72,1,No
+CUST-00816,F,2006-03-15,Bahir Dar,Postpaid,36.0,34.95,2,No
+CUST-00953,F,1955-02-12,KINSHASA,Prepaid,55.0,20.75,0,No
+CUST-00570,F,1989-06-11,kisangani,Prepaid,36.0,50.34,1,No
+CUST-00233,M,1998-12-01,Hawassa,Postpaid,86.0,36.01,1,No
+CUST-00957,M,1963-07-11,Addis Ababa,PREPAID,57.0,32.41,3,No
+CUST-01186,F,1995-07-20,Gondar,Postpaid,19.0,49.72,0,No
+CUST-00813,M,1981-03-23,Hawassa,Postpaid,30.0,27.49,0,No
+CUST-00591,F,2007-12-28,Bahir Dar,Postpaid,34.0,49.87,1,Yes
+CUST-00159,F ,2007-08-03,Addis Ababa,Prepaid,15.0,19.97,1,No
+CUST-00316,M,1958-08-22,lubumbashi,Prepaid,10.0,19.42,2,Yes
+CUST-00257,M,1983-06-07,Gondar,Prepaid,67.0,28.55,0,No
+CUST-01116,M,2008-02-10,Kinshasa,Postpaid,68.0,31.6,1,No
+CUST-00097,M,1996-09-26,Lubumbashi,Prepaid,9.0,21.73,0,No
+CUST-01184,M,1988-11-07,Kinshasa,Postpaid,85.0,32.07,0,No
+CUST-00463,,1979-03-19,Hawassa,Prepaid,27.0,25.04,0,No
+CUST-00385,F,1979-09-17,Lubumbashi,Prepaid,62.0,23.98,1,No
+CUST-01109,F,1963-02-03,Hawassa,Prepaid,62.0,9.73,1,No
+CUST-00178,F,2008-03-22,Hawassa,Postpaid,45.0,29.72,1,No
+CUST-00475,F,1985-01-31,Kinshasa,Prepaid,5.0,,2,No
+CUST-00329,M,1987-07-03,Addis Ababa,Prepaid,71.0,16.97,1,No
+CUST-00315,F,2003-02-25,Lubumbashi,Postpaid,61.0,28.75,1,No
+CUST-00416,male,1978-05-06,Kinshasa,Prepaid,13.0,19.62,0,No
+CUST-00358,M,2006-04-17,Addis Ababa,Prepaid,28.0,33.07,2,No
+CUST-00348,F,1965-11-05,Kinshasa,Prepaid,21.0,10.83,2,No
+CUST-00505,M,1985-12-23,Kisangani,Prepaid,57.0,17.55,3,No
+CUST-00299,M,1972-09-12,Addis Ababa,Prepaid,45.0,24.41,0,No
+CUST-01070,F,1981-09-01,Lubumbashi,Postpaid,,44.4,1,No
+CUST-01009,M,1974-03-24,Addis Ababa,Prepaid,3.0,17.64,0,Yes
+CUST-00789,F,1989-02-20,Addis Ababa,Prepaid,10.0,23.8,1,No
+CUST-00706,M,1981-06-22,Addis Ababa,Prepaid,20.0,19.68,1,No
+CUST-00961,M,1984-10-20,Kisangani,Prepaid,15.0,15.23,1,No
+CUST-00659,male,2003-08-19,Addis Ababa,Prepaid,32.0,23.78,0,No
+CUST-00250,M,1973-02-19,Goma,postpaid,67.0,29.97,0,No
+CUST-00844,F,1961-08-15,Lubumbashi,Prepaid,54.0,28.71,3,Yes
+CUST-00016,F,1992-01-27,Kinshasa,Prepaid,1.0,14.46,1,No
+CUST-01145,F,2007-12-29,Lubumbashi,Prepaid,,22.86,0,No
+CUST-00160,M,1960-07-22,Addis Ababa,Prepaid,69.0,28.44,0,No
+CUST-01095,M,1987-09-10,addis ababa,Prepaid,69.0,15.82,0,No
+CUST-00611,M,1975-02-26,Addis Ababa,Pre-paid,43.0,17.92,3,No
+CUST-00361,,2004-09-28,bahir dar,Prepaid,66.0,20.08,0,No
+CUST-00049,f,1969-11-19,Addis Ababa,Prepaid,18.0,13.7,1,No
+CUST-00203,F,1982-11-07,Kisangani,Prepaid,61.0,,0,No
+CUST-00331,M,1989-12-06,Addis Ababa,Prepaid,70.0,16.79,1,No
+CUST-00599,F,2000-03-02,Hawassa,Postpaid,75.0,,0,No
+CUST-00511,F,,Kinshasa,Prepaid,27.0,15.41,0,No
+CUST-00113,F,1972-03-05,Lubumbashi,Prepaid,50.0,15.13,0,No
+CUST-00339,F,1987-11-10,Kinshasa,Prepaid,36.0,28.59,0,No
+CUST-00308,M,1992-04-22,Addis Ababa,Prepaid,,16.39,3,Yes
+CUST-00790,M,1989-04-21,Addis-Ababa,Prepaid,34.0,16.87,3,No
+CUST-00423,F,1988-05-06,Kinshasa ,Prepaid,37.0,12.86,0,No
+CUST-00417,M,1984-04-28,Kinshasa,Prepaid,31.0,21.4,1,No
+CUST-00952,M,1993-03-20,Kinshasa,Pre-paid,42.0,11.35,2,No
+CUST-00411,M,1977-07-18,Addis-Ababa,Prepaid,36.0,,0,No
+CUST-00981,F ,1996-02-25,Hawassa,Prepaid,8.0,18.37,2,No
+CUST-00792,F,1960-04-05,Lubumbashi,Prepaid,10.0,11.94,0,No
+CUST-00856,M,1996-11-29,Goma,Postpaid,8.0,35.58,1,No
+CUST-00645,M,2008-01-29,Addis Ababa,Postpaid,26.0,34.38,0,No
+CUST-00396,F,1954-08-24,Goma,Prepaid,36.0,14.6,0,No
+CUST-00668,M,1955-10-02,Hawassa,prepaid,15.0,34.8,0,No
+CUST-00460,M,1985-05-09,Addis Ababa,Prepaid,51.0,16.86,1,No
+CUST-00656,F,1980-07-23,Lubumbashi,Prepaid,47.0,23.38,0,No
+CUST-00128,F,1997-12-28,Kinshasa,Postpaid,33.0,31.7,0,No
+CUST-01058,F,1983-05-10,KINSHASA,Postpaid,51.0,41.45,0,No
+CUST-01190,M,1980-07-27,Addis Ababa,Prepaid,15.0,16.98,0,No
+CUST-00775,M,1995-02-25,Kinshasa,Prepaid,45.0,17.76,1,Yes
+CUST-00774,M,1983-05-24,Gondar,Postpaid,69.0,40.35,1,No
+CUST-00450,F,1999-11-24,addis ababa,Prepaid,35.0,24.69,0,Yes
+CUST-00238,M,1978-04-05,Addis Ababa,Prepaid,26.0,19.11,1,Yes
+CUST-00168,M,1994-10-30,Gondar,Prepaid,10.0,13.51,0,No
+CUST-00783,F ,1965-09-12,Goma,Prepaid,66.0,12.88,1,No
+CUST-00636,M,1969-05-29,Kinshasa ,Prepaid,67.0,15.35,2,No
+CUST-00081,M,1994-10-15,Addis Ababa,Prepaid,8.0,10.68,1,No
+CUST-00415,f,2004-04-12,,Prepaid,2.0,23.18,3,Yes
+CUST-00670,F ,1984-05-16,Lubumbachi,prepaid,40.0,8.75,2,No
+CUST-00301,F,1990-04-02,Addis Ababa,Prepaid,50.0,23.15,0,No
+CUST-00643,M,1974-02-21,Kinshasa,Postpaid,35.0,30.28,0,No
+CUST-00325,F,2007-08-01,Gondar,Prepaid,35.0,21.33,0,Yes
+CUST-00936,F,1991-11-20,Kinshasa,Prepaid,24.0,20.64,0,No
+CUST-00216,F,1979-06-11,Addis Ababa,Prepaid,12.0,37.41,0,No
+CUST-00622,M,1986-03-02,Goma,POSTPAID,67.0,29.49,1,No
+CUST-00031,M,1966-10-01,Addis Ababa,Postpaid,66.0,36.39,0,No
+CUST-00753,f,1972-08-06,Kinshasa,Prepaid,31.0,12.23,3,No
+CUST-00243,M,1982-07-23,Kinshasa,Prepaid,16.0,25.4,2,Yes
+CUST-00730,M,1988-09-29,Kisangani,Postpaid,66.0,25.22,1,No
+CUST-00641,M,1984-05-24,addis ababa,Prepaid,57.0,23.73,1,No
+CUST-00401,F,1993-03-10,Lubumbashi,Postpaid,84.0,31.23,1,No
+CUST-01006,F,1984-10-20,Lubumbashi,Postpaid,27.0,29.71,2,Yes
+CUST-00210,F,1969-11-12,Kisangani,Prepaid,14.0,22.17,3,Yes
+CUST-00548,F,1998-03-17,Kinshasa ,Postpaid,82.0,23.18,0,No
+CUST-00436,M,1956-01-29,Kinshasa,Prepaid,15.0,17.97,0,No
+CUST-01142,M,1987-12-12,Addis Ababa,Prepaid,53.0,16.86,1,No
+CUST-01110,female,1984-01-16,Kinshasa,PREPAID,63.0,19.01,1,No
+CUST-00569,M,1974-07-19,Lubumbashi,Prepaid,64.0,18.61,1,No
+CUST-00404,F,,Kinshasa,Prepaid,6.0,9999.0,1,No
+CUST-00912,F,2007-11-21,Bahir Dar,Postpaid,13.0,38.49,0,No
+CUST-00363,F,2007-06-07,Kinshasa,Prepaid,20.0,39.45,1,No
+CUST-00272,M,1987-11-17,Kinshasa,Prepaid,51.0,13.6,2,Yes
+CUST-00467,F,1994-06-15,Addis Ababa,Prepaid,12.0,21.92,1,No
+CUST-01085,M,1979-03-14,Hawassa,Prepaid,15.0,14.75,2,No
+CUST-00778,F,1971-05-25,Kinshasa,Prepaid,49.0,18.2,1,No
+CUST-00278,F,1979-03-07,Kisangani,Postpaid,51.0,,1,No
+CUST-01083, M,,Bahir Dar,Postpaid,67.0,34.22,0,No
+CUST-01159,F,1984-11-26,Goma,Prepaid,12.0,24.98,0,No
+CUST-01149,M,1953-09-28,kisangani,PREPAID,40.0,16.64,0,No
+CUST-00698,M,1991-06-29,Addis Ababa,Prepaid,48.0,19.13,1,No
+CUST-00443,male,1997-12-12,Addis Ababa,Prepaid,42.0,20.05,0,No
+CUST-00300,F,1999-05-03,Addis Ababa,Postpaid,71.0,32.62,0,No
+CUST-00376,M,1900-01-01,Kinshasa,Prepaid,16.0,20.69,0,Yes
+CUST-00664,F,1999-10-07,Kinshasa,Postpaid,43.0,37.52,0,No
+CUST-01182,,1989-07-25,Kinshasa,Postpaid,82.0,45.47,0,No
+CUST-00612,M,1992-08-27,Addis Ababa,postpaid,40.0,31.22,0,No
+CUST-00473,F,1972-02-14,Kinshasa,Prepaid,59.0,16.17,1,No
+CUST-00852,M,1992-04-21,KINSHASA,Prepaid,52.0,22.08,0,No
+CUST-01103,M,,Addis Ababa,Prepaid,54.0,21.24,2,No
+CUST-00389,M,2007-10-08,Kinshasa,Postpaid,13.0,46.0,1,No
+CUST-00023,F,1977-06-28,Hawassa,Postpaid,49.0,40.58,1,No
+CUST-00701,F,1972-02-27,Kinshasa,Postpaid,53.0,32.6,2,No
+CUST-00916,F,2008-01-19,Hawassa,prepaid,48.0,17.74,2,No
+CUST-00424,m,1967-07-02,Kinshasa,Postpaid,26.0,32.0,1,No
+CUST-01088,F,1980-10-10,Addis Ababa,Postpaid,37.0,34.28,0,No
+CUST-00744,male,1994-06-23,Kinshasa,Prepaid,53.0,22.92,1,Yes
+CUST-00956,F,2000-03-31,Bahir Dar,Prepaid,11.0,32.88,3,Yes
+CUST-00743,M,1967-11-10,Gondar,Postpaid,36.0,34.0,1,No
+CUST-00143,M,2001-07-04,Bahir Dar,Prepaid,64.0,14.64,2,No
+CUST-00051,M,1978-12-11,Kinshasa,Prepaid,8.0,11.47,0,No
+CUST-00721,M,1986-05-18,Kisangani,Prepaid,28.0,17.11,0,No
+CUST-00761,F ,1978-03-06,Addis Ababa,Postpaid,50.0,42.85,2,No
+CUST-00082,M,1996-12-23,Lubumbashi,Prepaid,59.0,21.83,0,No
+CUST-00483,F,1997-11-19,Addis Ababa,Prepaid,29.0,21.43,2,No
+CUST-00322,F,1990-11-25,Goma,postpaid,57.0,27.86,1,No
+CUST-01003,F,1993-03-20,Kinshasa,Prepaid,37.0,21.01,2,No
+CUST-00719,F,1972-05-01,Addis Ababa,Prepaid,15.0,17.22,1,No
+CUST-00984,M,1996-05-08,Goma,Prepaid,72.0,14.13,2,No
+CUST-00067,M,1988-02-06,Addis Ababa,Postpaid,48.0,36.81,0,No
+CUST-00960,Male,1981-11-10,Kisangani,Prepaid,55.0,23.81,1,No
+CUST-00937,m,2007-09-30,Hawassa,Prepaid,20.0,26.12,0,No
+CUST-00772,female,1999-05-17,Addis Ababa,Prepaid,50.0,18.13,2,No
+CUST-00418,F,1974-03-07,Addis Ababa,Prepaid,3.0,17.85,0,No
+CUST-01168,M,1997-07-15,Kisangani,Prepaid,62.0,67.18,0,No
+CUST-00065,F,1979-11-25,Addis Ababa,Prepaid,23.0,14.06,0,No
+CUST-00944,F,1985-11-12,Lubumbashi,Prepaid,3.0,12.87,1,No
+CUST-00935,M,2019-03-15,addis ababa,Prepaid,5.0,,3,Yes
+CUST-01104,M,1980-09-19,Gondar,Prepaid,19.0,19.27,2,No
+CUST-00492,F,1981-10-12,Addis Ababa,Postpaid,39.0,30.22,2,No
+CUST-00733,F,,Kinshasa,Prepaid,64.0,18.47,0,No
+CUST-00836,F,2005-06-08,,Prepaid,21.0,,2,No
+CUST-00066,F,1960-03-15,Addis Ababa,Postpaid,78.0,39.69,2,No
+CUST-01023,M,2004-02-14,Hawassa,Prepaid,6.0,27.72,1,No
+CUST-00596,M,,Kinshasa ,Prepaid,69.0,19.06,0,No
+CUST-01013,F,1998-08-15,Goma,Prepaid,20.0,19.58,4,No
+CUST-00297,F,1995-11-06,Hawassa,Postpaid,60.0,45.41,0,No
+CUST-00420,M,1986-02-05,Bahir Dar,Postpaid,40.0,35.81,0,No
+CUST-00439,M,1988-09-22,Addis Ababa,Prepaid,23.0,24.05,0,Yes
+CUST-00262,F,1983-04-05,Gondar,Prepaid,65.0,19.76,1,No
+CUST-00726, M,2001-01-20,Kinshasa,prepaid,58.0,14.72,4,No
+CUST-00282,Male,2003-12-01,Kinshasa,Postpaid,35.0,33.39,2,No
+CUST-00859,M,1976-08-15,Lubumbashi,PREPAID,51.0,13.47,5,No
+CUST-00883,F,2002-07-06,Bahir Dar,Prepaid,1.0,24.65,2,No
+CUST-00189,F,1982-03-05,Addis Ababa,Prepaid,69.0,24.14,4,Yes
+CUST-00930,Male,2004-03-27,Addis Ababa,Prepaid,,23.08,4,Yes
+CUST-00252,F,1982-10-13,Gondar,Prepaid,68.0,10.88,2,No
+CUST-00784,M,1992-01-21,Addis Ababa,Prepaid,2.0,37.25,1,No
+CUST-01124,M,1997-01-31,Kinshasa,Prepaid,26.0,25.98,1,No
+CUST-00515,,2006-06-24,Lubumbashi,Prepaid,65.0,21.04,0,No
+CUST-00619,M,2003-10-03,Kinshasa,Prepaid,25.0,16.45,0,No
+CUST-00488,,1958-05-07,Kinshasa,Postpaid,58.0,40.22,0,No
+CUST-00274, M,1995-11-15,Addis-Ababa,prepaid,71.0,,0,No
+CUST-00997,M,1971-03-19,Addis Ababa,Prepaid,23.0,21.82,0,No
+CUST-01191,female,1983-05-08,Goma,Postpaid,24.0,34.66,2,No
+CUST-00449,F,1991-07-09,kinshasa,Postpaid,20.0,33.72,2,Yes
+CUST-00412,F,2007-09-26,Addis Ababa,Postpaid,57.0,38.43,0,No
+CUST-00888,Male,1966-10-11,Kinshasa,Prepaid,,20.07,1,Yes
+CUST-00751,F,1999-10-03,Kinshasa,Prepaid,10.0,31.72,0,No
+CUST-00971,M,1964-09-25,Kinshasa,Postpaid,-3.0,32.47,2,Yes
+CUST-00987,F,2007-03-30,Lubumbashi,Prepaid,20.0,31.23,1,Yes
+CUST-00150,M,2007-10-25,Kinshasa ,Prepaid,,23.73,2,No
+CUST-00219,F,1987-11-14,Bahir Dar,Postpaid,45.0,33.91,0,No
+CUST-00240,F,1995-07-09,Kinshasa,Prepaid,21.0,22.28,2,No
+CUST-00752,M,1984-06-04,Lubumbashi,Prepaid,16.0,14.43,3,Yes
+CUST-00193,M,1990-12-19,Kinshasa,Prepaid,8.0,16.48,0,Yes
+CUST-00192,F,1981-03-18,Kinshasa,Postpaid,79.0,39.82,0,No
+CUST-01061,F,2002-01-06,Hawassa,Prepaid,44.0,43.57,0,No
+CUST-00737,M,1981-08-30,Kinshasa,Postpaid,,22.93,2,Yes
+CUST-00705,,1966-03-02,Kinshasa,Prepaid,38.0,17.14,0,No
+CUST-00738,F,2008-04-29,Lubumbashi,prepaid,1.0,18.71,1,No
+CUST-00624,F,1984-08-30,Goma,prepaid,46.0,14.86,1,No
+CUST-00978,F,2002-08-19,lubumbashi,Postpaid,73.0,33.11,1,No
+CUST-00741,M,2008-02-16,Kinshasa,Prepaid,11.0,14.92,2,No
+CUST-00583,M,1982-11-30,Kinshasa,Prepaid,27.0,23.88,0,No
+CUST-01132,male,2000-06-16,Kisangani,Prepaid,29.0,27.22,0,No
+CUST-00324,F,1991-04-10,kisangani,Prepaid,30.0,17.35,0,No
+CUST-00969,M,1988-06-17,Addis Ababa,Prepaid,55.0,21.04,2,No
+CUST-00894,M,2007-07-17,Kinshasa,Prepaid,55.0,17.12,1,No
+CUST-00688,M,1959-06-29,Hawassa,Prepaid,64.0,16.81,1,No
+CUST-00438,F,1994-12-09,Kisangani,Prepaid,31.0,17.45,4,No
+CUST-00807, M,2008-02-07,Addis Ababa,Prepaid,-9.0,14.76,0,No
+CUST-00877,F,2003-11-26,,Prepaid,56.0,19.96,0,No
+CUST-00342,Male,1989-06-14,Hawassa,Postpaid,55.0,28.85,0,No
+CUST-00003,F,1988-10-27,Gondar,Postpaid,30.0,32.67,2,No
+CUST-00230,M,1993-11-03,Kinshasa,Prepaid,67.0,12.01,0,No
+CUST-00740,M,1975-01-14,Lubumbashi,Prepaid,38.0,19.81,0,No
+CUST-01178,F,1998-09-17,Lubumbashi,Prepaid,1.0,18.58,1,Yes
+CUST-00077,M,1963-12-23,Kinshasa,Prepaid,31.0,20.97,2,No
+CUST-01127, M,1977-03-13,kisangani,Prepaid,65.0,15.81,1,No
+CUST-00372,F,1995-01-22,Kinshasa,Postpaid,12.0,37.72,1,Yes
+CUST-00181,M,1998-11-01,Bahir Dar,Pre-paid,72.0,13.98,0,No
+CUST-00745,F,1984-07-07,Kisangani,Postpaid,85.0,39.85,0,No
+CUST-00578,M,2006-01-24,Addis Ababa,Prepaid,63.0,28.21,1,No
+CUST-00770,M,,ADDIS ABABA,Prepaid,64.0,12.17,1,No
+CUST-00795,M,1984-06-24,Kinshasa,Prepaid,43.0,16.21,0,No
+CUST-01045,M,1979-11-14,Kinshasa,Postpaid,78.0,47.25,0,No
+CUST-01036,F,1997-09-29,Addis Ababa,Prepaid,,19.28,2,No
+CUST-00870,M,1993-07-31,Kinshasa,Prepaid,69.0,14.97,1,No
+CUST-00590, M,1977-07-31,Kinshasa,PREPAID,30.0,19.35,2,Yes
+CUST-01046,M,1998-11-25,Lubumbashi,Prepaid,62.0,25.49,1,No
+CUST-00854,f,1978-11-05,Bahir Dar,Prepaid,17.0,11.62,3,Yes
+CUST-01011,F,1992-04-05,Addis Ababa,Prepaid,67.0,17.51,1,No
+CUST-00931,M,1982-08-30,Kinshasa,Postpaid,93.0,37.93,2,No
+CUST-00038,M,2007-09-10,Goma,Prepaid,62.0,,2,No
+CUST-00354,M,1981-04-06,Addis Ababa,Prepaid,3.0,13.6,1,No
+CUST-01119,M,,KINSHASA,Prepaid,23.0,16.75,1,No
+CUST-00237,M,1990-11-17,Goma,Prepaid,15.0,11.33,0,No
+CUST-01068,M,1970-09-17,Addis Ababa,Prepaid,37.0,13.53,2,No
+CUST-00500,F,1991-06-12,Kisangani,Prepaid,7.0,16.56,0,No
+CUST-00554,F,2008-04-29,Bahir Dar,Postpaid,76.0,45.26,5,Yes
+CUST-00056,F,1977-08-11,ADDIS ABABA,Prepaid,30.0,11.5,2,No
+CUST-00303,M,1967-04-19,Kisangani,Prepaid,7.0,10.24,0,No
+CUST-00287,F,1991-12-26,Kinshasa,Prepaid,43.0,18.66,3,Yes
+CUST-01052,F,1985-09-05,Kinshasa ,PREPAID,17.0,13.63,0,Yes
+CUST-00220,F,1994-07-06,Lubumbashi,Post-paid,60.0,35.1,1,No
+CUST-00665,F,1971-12-31,Lubumbashi,Prepaid,46.0,14.97,0,No
+CUST-00388,F,1992-03-05,Hawassa,Prepaid,23.0,15.81,0,No
+CUST-00771, M,1999-06-05,kinshasa,Postpaid,34.0,48.21,0,No
+CUST-00391,m,2024-11-02,Addis Ababa,Postpaid,64.0,35.35,1,No
+CUST-00353,M,1985-04-17,Addis-Ababa,Postpaid,61.0,69.98,1,No
+CUST-00194,M,1992-09-27,Gondar,Prepaid,21.0,25.86,0,No
+CUST-00236,F,1997-10-03,Gondar,Prepaid,52.0,27.55,0,No
+CUST-01062,F,2007-08-13,Addis Ababa,Postpaid,69.0,31.56,0,No
+CUST-00481,F,1974-11-24,Lubumbashi,Prepaid,5.0,20.87,0,Yes
+CUST-00568,M,1993-09-24,Kinshasa,Prepaid,51.0,27.88,1,No
+CUST-00117,F,1998-01-09,Addis Ababa,Prepaid,4.0,30.05,0,No
+CUST-00983,,1985-12-18,Addis Ababa,POSTPAID,49.0,44.95,0,No
+CUST-00654,F,1981-07-04,Kinshasa,Postpaid,13.0,29.48,0,No
+CUST-01012,M,1986-03-21,addis ababa,Prepaid,54.0,21.63,2,No
+CUST-01130,M,2000-10-22,Hawassa,Prepaid,7.0,24.58,0,No
+CUST-00802,M,1996-10-13,Lubumbashi,Postpaid,56.0,35.92,0,No
+CUST-00814,M,2008-05-11,Addis Ababa,Prepaid,36.0,22.42,3,No
+CUST-00121,M,1992-10-26,Addis Ababa,Prepaid,13.0,12.27,0,No
+CUST-00857,F,2005-02-04,Addis Ababa,Prepaid,24.0,21.07,0,Yes
+CUST-01042,M,1982-08-04,Addis Ababa,Prepaid,12.0,36.1,0,No
+CUST-01166,F,1988-06-19,Gondar,Postpaid,20.0,31.92,2,No
+CUST-00063,M,1980-08-02,,Prepaid,69.0,40.72,1,No
+CUST-00697,F,1980-11-28,addis ababa,Prepaid,27.0,34.14,0,Yes
+CUST-00454,M,2003-04-30,,Prepaid,64.0,34.77,1,No
+CUST-00516,F,1994-09-27,Kinshasa,Prepaid,67.0,14.16,2,Yes
+CUST-00571,F,2000-02-03,Lubumbashi,Prepaid,47.0,17.08,0,No
+CUST-00224,M,1995-09-12,Hawassa,Postpaid,32.0,46.36,0,No
+CUST-00614,M,2002-11-16,Hawassa,Prepaid,63.0,28.63,0,Yes
+CUST-00222,Male,1966-12-19,Goma,POSTPAID,56.0,31.34,0,No
+CUST-00704,M,1993-08-18,Bahir Dar,Postpaid,73.0,30.58,0,No
+CUST-00831, M,2001-10-19,Addis Ababa,Prepaid,27.0,25.85,1,No
+CUST-00466,F,1992-11-15,Addis Ababa,Prepaid,6.0,14.37,2,Yes
+CUST-00053, M,1981-09-09,Addis Ababa,Prepaid,,18.06,3,No
+CUST-01117,M,2001-09-02,Kinshasa ,Prepaid,,21.58,1,No
+CUST-00486,M,1976-01-04,Lubumbashi,Prepaid,16.0,9.51,0,No
+CUST-01164,F,2004-01-11,Kinshasa,Prepaid,10.0,16.45,2,Yes
+CUST-00965,F,1985-12-15,Hawassa,Prepaid,46.0,23.82,1,No
+CUST-00156,M,1982-01-12,Addis Ababa,Prepaid,28.0,22.21,3,No
+CUST-00963,M,1978-05-13,Kinshasa,PREPAID,1.0,23.02,0,No
+CUST-00601,F,1973-02-19,Goma,Postpaid,74.0,31.91,1,No
+CUST-00921,M,1994-07-22,Kinshasa,Prepaid,24.0,25.72,0,No
+CUST-00249,F ,1990-06-01,Lubumbashi,Prepaid,,24.43,0,No
+CUST-00442,M,,Kinshasa,Prepaid,66.0,14.89,1,No
+CUST-01107,F,1988-04-19,Kinshasa,Prepaid,3.0,12.74,0,No
+CUST-01120,F,2006-01-12,Bahir Dar,Postpaid,88.0,49.33,2,No
+CUST-00543,M,1981-04-12,Gondar,Postpaid,14.0,32.3,0,No
+CUST-00702,M,1982-06-11,Lubumbashi,Pre-paid,13.0,36.68,1,No
+CUST-00118,M,1991-01-20,Addis Ababa,Prepaid,45.0,23.64,2,No
+CUST-00758,M,,Bahir Dar,Prepaid,32.0,25.32,2,Yes
+CUST-00629,F,1968-11-30,Addis Ababa,Prepaid,37.0,11.42,2,No
+CUST-01183,M,1974-05-13,KINSHASA,PREPAID,15.0,12.12,2,No
+CUST-00968,M,1985-07-30,Kinshasa,Prepaid,47.0,16.89,0,No
+CUST-00292,F,1986-08-01,Kinshasa,PREPAID,32.0,20.78,0,No
+CUST-01064,M,1977-07-18,Addis Ababa,Prepaid,50.0,27.23,1,Yes
+CUST-00382,M,1963-11-12,Bahir Dar,Prepaid,37.0,18.2,1,No
+CUST-00908,female,1998-12-10,Kinshasa,Prepaid,48.0,19.52,0,No
+CUST-00954,F,2000-01-27,KINSHASA,Prepaid,57.0,18.9,1,No
+CUST-00201,M,1978-01-05,Addis Ababa,Prepaid,20.0,23.84,2,Yes
+CUST-00597,f,1997-11-02,Addis Ababa,Prepaid,20.0,21.78,1,No
+CUST-01027,F,2007-09-30,Hawassa,Prepaid,4.0,19.26,1,No
+CUST-01161,F,1983-10-19,Kinshasa,Prepaid,14.0,26.16,1,No
+CUST-00349,M,2007-08-29,Addis Ababa,Prepaid,67.0,20.21,0,No
+CUST-00900,M,2001-02-12,Kisangani,Prepaid,53.0,35.18,2,No
+CUST-00506,F,1983-09-18,Addis Ababa,Prepaid,37.0,15.9,1,No
+CUST-00349,M,2007-08-29,Addis Ababa,Prepaid,67.0,20.21,0,No
+CUST-00970,m,1998-02-02,Kinshasa,Prepaid,16.0,37.34,2,No
+CUST-01184,M,1988-11-07,Kinshasa,Postpaid,85.0,32.07,0,No
+CUST-00341,F,2004-07-23,Kinshasa,Prepaid,21.0,28.08,1,Yes
+CUST-00616,F,1999-12-08,Addis Ababa,Prepaid,66.0,17.99,1,No
+CUST-00155,F,1982-04-12,Kinshasa,Prepaid,38.0,25.08,2,No
+CUST-01128,M,1989-03-04,Addis Ababa,Prepaid,20.0,13.49,1,No
+CUST-00799,F,1989-03-03,,Prepaid,43.0,27.21,0,Yes
+CUST-00078,M,1982-10-20,Addis Ababa,Prepaid,1.0,16.89,1,No
+CUST-00288,M,1985-04-15,Lubumbashi,Prepaid,26.0,18.86,1,Yes
+CUST-00323,F,1993-03-06,Lubumbashi,Prepaid,8.0,13.59,0,No
+CUST-00861,F,2007-08-31,addis ababa,Prepaid,4.0,17.81,1,Yes
+CUST-00901,F,1971-07-20,Goma,Postpaid,38.0,9999.0,0,No
+CUST-00834,M,1982-01-07,Addis Ababa,Prepaid,22.0,15.39,3,Yes
+CUST-00083,M,2008-03-16,Gondar,Prepaid,9.0,15.41,1,No
+CUST-00830,F,1984-05-24,Kinshasa,Prepaid,50.0,14.78,1,No
+CUST-00465,F,1983-07-08,Addis Ababa,PREPAID,,9999.0,3,Yes
+CUST-00884,M,2006-09-27,goma,Prepaid,4.0,18.71,0,Yes
+CUST-00793,M,1983-07-11,Lubumbashi,Prepaid,67.0,12.5,1,No
+CUST-01195,F,1983-06-26,Bahir Dar,Prepaid,44.0,17.03,0,No
+CUST-00833,M,1983-05-28,Lubumbashi,Prepaid,9.0,15.23,2,No
+CUST-00334,F,2000-04-12,Gondar,Prepaid,37.0,16.23,2,No
+CUST-00011,f,1983-09-04,Lubumbashi,Prepaid,60.0,14.74,3,No
+CUST-00739,M,,Lubumbashi,Postpaid,72.0,81.7,1,No
+CUST-00471,M,2005-04-03,Lubumbashi,Prepaid,13.0,36.9,1,Yes
+CUST-00033,M,2000-06-18,Lubumbashi,Prepaid,52.0,26.87,0,No
+CUST-00819,F,1980-08-05,Addis Ababa,Pre-paid,58.0,17.14,2,No
+CUST-00414,M,2000-04-04,Bahir Dar,Prepaid,47.0,15.6,0,No
+CUST-00581,M,1980-09-13,Kisangani,Prepaid,44.0,21.43,1,No
+CUST-00383,M,1998-03-03,Addis Ababa,Prepaid,48.0,16.17,0,No
+CUST-00864,M,2008-06-12,Addis Ababa,Prepaid,62.0,19.8,2,No
+CUST-00797,M,1988-04-17,Kinshasa,Prepaid,23.0,15.38,0,No
+CUST-01157,M,1980-10-23,Kinshasa,Prepaid,31.0,13.89,1,No
+CUST-00878,male,2001-09-02,Lubumbashi,Prepaid,72.0,31.59,1,No
+CUST-01163,M,2002-03-13,Gondar,Postpaid,71.0,42.34,0,No
+CUST-00379,F,1980-01-12,Lubumbashi,Prepaid,4.0,26.66,2,No
+CUST-00090,F,1978-02-09,Kisangani,Prepaid,5.0,19.88,1,Yes
+CUST-00829,F,1996-12-12,Bahirdar,Prepaid,1.0,19.65,1,Yes
+CUST-00602,F,1974-08-15,Addis Ababa,Prepaid,54.0,17.68,2,No
+CUST-00214,F,1985-08-21,Gondar,Postpaid,-5.0,27.79,0,No
+CUST-00333,F,1977-02-27,Addis Ababa,Prepaid,4.0,14.12,2,No
+CUST-00134,F,1987-12-31,Lubumbashi,Prepaid,40.0,12.49,0,No
+CUST-00347,M,2005-10-23,Hawassa,Prepaid,6.0,21.18,1,No
+CUST-00899,Male,1991-04-26,Kinshasa,Pre-paid,58.0,16.96,2,No
+CUST-00008,M,2008-06-27,Addis Ababa,Prepaid,21.0,26.19,0,No
+CUST-00882,M,1996-02-12,Addis Ababa,Prepaid,9.0,18.63,2,Yes
+CUST-00321, M,1980-11-01,Bahir Dar,Prepaid,56.0,17.21,1,No
+CUST-01081,male,1994-06-06,Kinshasa,Prepaid,26.0,23.03,0,No
+CUST-00188, M,2000-01-05,Kinshasa,Prepaid,1.0,33.0,1,No
+CUST-00635,M,1995-05-08,Kinshasa,Postpaid,74.0,33.52,2,No
+CUST-00553,F ,1990-02-23,Kinshasa,Pre-paid,62.0,13.57,0,No
+CUST-00305,F,,Gondar,Prepaid,2.0,16.26,0,No
+CUST-00032,F,1973-09-20,Hawassa,Prepaid,37.0,21.38,2,No
+CUST-00876,F,1970-08-15,Bahir Dar,Postpaid,32.0,40.52,0,Yes
+CUST-00685,male,2000-04-01,Addis Ababa,Postpaid,68.0,38.6,1,No
+CUST-01089,M,1991-05-02,Goma,Prepaid,30.0,13.21,0,No
+CUST-00241,M,1991-11-15,Gondar,Prepaid,61.0,21.02,0,No
+CUST-00068,F,1990-04-05,Lubumbachi,PREPAID,17.0,23.2,2,Yes
+CUST-00175,F,1978-11-02,Kinshasa,Prepaid,37.0,33.97,2,No
+CUST-00767,F ,1977-11-20,Kinshasa,Prepaid,23.0,16.65,0,No
+CUST-01194,M,1981-02-20,Hawassa,Prepaid,49.0,19.55,0,No
+CUST-00246,F,1977-08-21,Gonder,Postpaid,33.0,27.77,1,No
+CUST-00057,F,1984-03-19,Goma,Prepaid,21.0,,1,No
+CUST-00631,M,1987-09-24,Bahir Dar,Postpaid,10.0,42.88,0,Yes
+CUST-00584,M,1992-06-15,Lubumbashi,Prepaid,14.0,10.98,0,No
+CUST-01048,F,1992-01-30,Addis Ababa,Postpaid,12.0,26.02,0,No
+CUST-00146,,1982-08-14,Kinshasa,Prepaid,,18.22,0,No
+CUST-00091,M,2007-08-11,Kinshasa,POSTPAID,65.0,42.71,0,No
+CUST-01138,M,1995-02-10,Goma,Prepaid,20.0,20.68,2,No
+CUST-00393,F,2004-05-21,Addis Ababa,Postpaid,27.0,35.61,1,No
+CUST-00893,F,1989-09-26,Kinshasa,Prepaid,51.0,25.87,0,No
+CUST-00683,Male,2007-08-10,Kinshasa,Prepaid,47.0,21.96,3,No
+CUST-00311,M,1977-03-31,,Postpaid,91.0,56.0,2,No
+CUST-00360,F,1982-10-08,Addis Ababa,Prepaid,44.0,22.99,1,No
+CUST-00094,M,1990-05-07,lubumbashi,Postpaid,8.0,29.17,1,Yes
+CUST-01129,F,1990-02-14,Addis Ababa,Postpaid,11.0,43.41,2,Yes
+CUST-01047,M,1985-03-03,Kinshasa,Pre-paid,51.0,38.28,1,No
+CUST-00377,F,2007-12-18,Bahir Dar,Prepaid,20.0,15.54,1,No
+CUST-00244,M,2008-04-05,Kisangani,Postpaid,85.0,43.92,1,No
+CUST-00535,F,1976-09-05,Kinshasa,Prepaid,68.0,18.63,2,No
+CUST-00088,M,1968-10-25,Goma,Postpaid,47.0,30.78,1,No
+CUST-00215,M,1900-01-01,Addis Ababa,Prepaid,55.0,20.42,2,No
+CUST-00445,Male,1971-06-10,Kinshasa,Prepaid,72.0,13.02,3,No
+CUST-00174,,1970-02-08,Bahir Dar,Postpaid,,25.11,1,No
+CUST-00426,F,1993-04-08,Gondar,Postpaid,58.0,34.45,0,No
+CUST-01063,M,1996-01-27,Kinshasa,Prepaid,68.0,25.44,0,No
+CUST-00119,F,1990-12-22,Goma,Prepaid,10.0,21.81,1,No
+CUST-00120,F,2007-03-24,Addis Ababa,Prepaid,44.0,24.6,0,No
+CUST-01035,F,1975-01-30,Lubumbashi,Prepaid,26.0,9999.0,0,No
+CUST-01096,male,1960-10-19,Lubumbashi,Post-paid,55.0,35.9,0,No
+CUST-00001,F ,1983-04-27,Addis Ababa,Prepaid,66.0,32.14,1,No
+CUST-00395,F,1969-08-24,Kinshasa,Postpaid,71.0,25.45,0,No
+CUST-00402,M,1997-11-18,Bahir Dar,Prepaid,26.0,17.46,0,No
+CUST-00405,M,1984-02-17,Hawassa,Prepaid,,16.69,0,No
+CUST-00880,M,1984-08-21,Addis Ababa,Prepaid,41.0,22.1,1,No
+CUST-00891,M,1995-12-07,Lubumbashi,Prepaid,31.0,14.14,2,No
+CUST-00163,F,1999-06-07,Kinshasa,Postpaid,24.0,36.24,1,No
+CUST-00115,M,1978-07-04,Kinshasa,Prepaid,4.0,23.65,0,No
+CUST-00671,M,,Kinshasa,Prepaid,9.0,10.26,1,Yes
+CUST-00151,F,1989-01-15,Gondar,Prepaid,,16.36,1,No
+CUST-00842,F,1993-09-29,,Prepaid,49.0,,2,No
+CUST-00982,F,2008-05-08,Gondar,Postpaid,57.0,37.29,0,No
+CUST-00562, M,1996-05-19,Kinshasa,Postpaid,15.0,35.91,1,No
+CUST-00369,M,2000-01-04,Lubumbashi,Postpaid,94.0,34.88,0,No
+CUST-00544,F,1990-01-17,Hawassa,Prepaid,7.0,16.08,3,No
+CUST-00478,M,1999-01-16,Addis Ababa,Prepaid,43.0,15.19,0,No
+CUST-01152,F,1977-09-05,Bahir Dar,Prepaid,1.0,22.91,0,No
+CUST-00533,F,1991-04-07,Lubumbashi,Prepaid,59.0,15.19,2,No
+CUST-00626,male,1940-08-07,Lubumbashi,Prepaid,69.0,17.14,2,No
+CUST-01022,M,1985-03-14,Addis Ababa,Prepaid,19.0,10.46,1,Yes
+CUST-00513,,1990-09-05,Kinshasa,Prepaid,37.0,21.36,1,No
+CUST-00840,F,1999-09-11,Kisangani,Prepaid,20.0,33.97,0,No
+CUST-00073,M,2000-02-24,Gondar,Postpaid,39.0,34.88,1,No
+CUST-00808,M,1987-05-22,Kinshasa,Prepaid,23.0,15.78,1,No
+CUST-00259,F,1973-12-04,Kinshasa,Prepaid,15.0,25.52,1,Yes
+CUST-00625,F,1991-06-02,Awassa,prepaid,70.0,17.29,0,No
+CUST-00827,F,1990-01-29,Addis Ababa,Prepaid,,19.98,0,No
+CUST-00235,M,1993-03-19,Bahir Dar,Prepaid,21.0,21.02,0,No
+CUST-00136,F ,1985-03-17,Kinshasa,Prepaid,15.0,13.28,1,No
+CUST-00617,F,1983-12-09,Addis Ababa,Postpaid,84.0,28.78,1,Yes
+CUST-00517,,1980-08-30,Lubumbashi,Prepaid,62.0,15.52,1,No
+CUST-01072,F,1968-03-07,addis ababa,Prepaid,65.0,14.28,0,No
+CUST-00837,F,1988-02-09,Addis Ababa,Post-paid,15.0,22.67,1,No
+CUST-00843,F,1994-11-28,kisangani,Postpaid,62.0,34.77,0,No
+CUST-00803,F,2001-11-26,Bahir Dar,Postpaid,27.0,,0,No
+CUST-00810,F,1995-01-22,Awassa,Prepaid,62.0,22.14,0,No
+CUST-00593,m,1968-04-26,Lubumbashi,Prepaid,33.0,15.54,2,No
+CUST-01079,F,1977-11-27,Addis Ababa,Postpaid,49.0,41.28,0,No
+CUST-00502,F,1974-07-25,Bahir Dar,POSTPAID,44.0,27.31,0,No
+CUST-00539,F,1980-08-14,Kinshasa ,Prepaid,44.0,11.54,0,No
+CUST-00946,F,1989-07-01,Kinshasa,Prepaid,,15.6,1,No
+CUST-00729,M,1985-09-30,Goma,Prepaid,2.0,26.21,0,No
+CUST-00582,F,1977-12-11,Kisangani,Prepaid,44.0,14.57,1,No
+CUST-00344,M,1983-01-21,Addis Ababa,Postpaid,56.0,31.7,2,Yes
+CUST-00977,M,1998-08-24,Goma,Prepaid,26.0,8.81,1,Yes
+CUST-00890,m,1971-04-27,Addis Ababa,Prepaid,18.0,23.29,2,No
+CUST-00294,F,1982-08-02,Kinshasa,Postpaid,69.0,29.95,0,No
+CUST-00365,F,1995-08-23,Addis Ababa,Prepaid,48.0,16.99,1,No
+CUST-00898,M,1999-07-07,Kinshasa,Prepaid,63.0,23.2,1,No
+CUST-00660,M,1996-01-31,Lubumbashi,Prepaid,10.0,15.26,0,No
+CUST-00015,M,1967-01-21,Goma,Prepaid,58.0,15.48,0,No
+CUST-00687,M,1980-11-22,Goma,Prepaid,49.0,19.96,0,No
+CUST-00087,M,2007-12-04,Addis Ababa,Postpaid,14.0,44.54,1,No
+CUST-00371,male,2002-07-15,Addis Ababa,Prepaid,39.0,20.96,1,No
+CUST-00166,F,1980-09-30,Lubumbashi,Prepaid,28.0,,3,No
+CUST-00132,M,1994-09-14,Bahir Dar,Prepaid,11.0,18.16,1,No
+CUST-00336,M,1998-11-01,Addis Ababa,PREPAID,36.0,27.76,2,No
+CUST-00060,F,2007-09-22,Kinshasa,Prepaid,29.0,15.58,0,No
+CUST-00710,F,1982-08-08,Goma,Postpaid,79.0,27.88,0,Yes
+CUST-01135,M,2002-03-28,Hawassa,Prepaid,61.0,29.18,1,No
+CUST-00677,M,1980-10-15,Bahir Dar,Prepaid,23.0,16.88,0,No
+CUST-00355,M,1988-11-19,Goma,Postpaid,47.0,31.09,1,No
+CUST-01014,M,1969-02-27,Awassa,Prepaid,65.0,15.32,2,No
+CUST-00425,M,1986-11-24,Addis Ababa,Postpaid,76.0,32.48,0,No
+CUST-00293,F,1990-05-22,,Postpaid,48.0,22.35,0,No
+CUST-00042,M,1983-05-30,Gondar,Prepaid,-8.0,18.51,1,No
+CUST-01082,M,1983-11-06,Bahir Dar,Prepaid,32.0,18.93,2,No
+CUST-00330,M,2008-02-23,Kinshasa,Postpaid,58.0,41.11,1,No
+CUST-00615,F,1975-06-16,Kinshasa,Prepaid,72.0,16.7,1,No
+CUST-00430,M,1990-05-03,Gondar,Postpaid,45.0,34.78,1,No
+CUST-00080,F,1953-11-29,Addis Ababa,Postpaid,24.0,22.51,1,No
+CUST-00694, M,1993-11-02,Lubumbashi,Postpaid,96.0,34.44,0,No
+CUST-00029,F ,1993-01-25,Kinshasa,Prepaid,23.0,17.36,3,No
+CUST-00708,M,2005-12-19,Addis Ababa,Prepaid,10.0,18.39,2,No
+CUST-01025,F,1973-10-19,Addis Ababa,Prepaid,70.0,21.97,2,No
+CUST-01187,F,2008-03-14,Lubumbashi,Prepaid,38.0,25.63,1,No
+CUST-00255,M,1994-10-17,Kinshasa,Prepaid,,23.76,0,No
+CUST-00161,F,2003-08-17,Kinshasa,Prepaid,41.0,17.05,0,No
+CUST-00459,M,1998-01-23,Addis Ababa,Postpaid,17.0,35.81,1,No
+CUST-00384,M,1984-11-20,Goma,Prepaid,9.0,12.71,1,Yes
+CUST-00314,F,2005-06-28,Lubumbashi,Prepaid,61.0,15.78,1,No
+CUST-00085,F,1974-09-14,Kinshasa,Postpaid,89.0,30.77,2,No
+CUST-00575,F,1956-12-08,Gondar,Prepaid,,14.58,2,Yes
+CUST-00763,F,1993-12-02,Kinshasa,Prepaid,68.0,31.42,1,No
+CUST-00137,M,,Hawassa,Postpaid,61.0,34.2,0,No
+CUST-00112,F,2001-07-01,Kinshasa ,Prepaid,53.0,27.09,5,No
+CUST-00195,F,1981-08-19,Kinshasa,Prepaid,24.0,11.43,0,No
+CUST-00853,M,1990-07-04,Gondar,Prepaid,67.0,11.14,1,No
+CUST-00179,F,1970-12-04,Bahir Dar,Pre-paid,13.0,15.93,0,No
+CUST-00556,F,1990-11-19,Kinshasa,Prepaid,61.0,21.06,2,No
+CUST-00724,M,1979-07-11,Hawassa,Prepaid,55.0,26.4,0,No
+CUST-00860,M,2007-08-12,kisangani,Prepaid,20.0,33.53,1,No
+CUST-00497,M,1979-01-23,Goma,Postpaid,84.0,27.38,2,No
+CUST-00904,F,1970-05-21,Goma,Postpaid,9.0,26.06,3,No
+CUST-00806,F,1988-04-24,Kinshasa,Prepaid,37.0,13.22,0,No
+CUST-00130,M,2007-08-11,Addis Ababa,Prepaid,46.0,35.15,0,No
+CUST-00716,M,1978-10-25,Kinshasa,Prepaid,46.0,17.88,3,No
+CUST-00338,F,1993-09-24,ADDIS ABABA,Prepaid,41.0,26.71,2,Yes
+CUST-00728,F,2000-02-26,Kinshasa,Prepaid,12.0,24.33,0,Yes
+CUST-00609,Male,1978-08-22,Addis Ababa,Prepaid,34.0,17.6,1,No
+CUST-00125,M,2008-06-10,Kinshasa,Postpaid,89.0,27.85,0,No
+CUST-00196,M,1979-11-14,kinshasa,Postpaid,82.0,32.18,0,No
+CUST-00227,M,2008-01-09,Kinshasa,Prepaid,53.0,18.97,1,No
+CUST-00690,M,1992-12-28,Kisangani,Postpaid,71.0,43.08,1,No
+CUST-00269,F,1962-11-30,Kinshasa,Pre-paid,70.0,10.47,0,No
+CUST-00153,M,2007-09-13,Kinshasa,Prepaid,45.0,8.43,2,No
+CUST-00910,M,1979-03-10,Kinshasa,Prepaid,2.0,20.68,2,No
+CUST-00585, M,1980-11-07,Bahir Dar,Prepaid,62.0,22.22,1,No
+CUST-00951,F,1988-07-16,Kisangani,Prepaid,64.0,12.24,0,No
+CUST-00104,M,1992-08-26,Hawassa,postpaid,89.0,39.08,0,No
+CUST-00594,F,1989-03-13,Addis Ababa,Prepaid,32.0,29.94,1,No
+CUST-01121,M,2008-05-18,Addis Ababa,Prepaid,72.0,20.13,0,No
+CUST-00787,M,1999-06-11,Gonder,Postpaid,72.0,49.22,0,No
+CUST-01019,F,,Kinshasa,Prepaid,52.0,18.03,0,No
+CUST-00885,F,1989-07-31,Kinshasa,Prepaid,66.0,20.47,0,No
+CUST-00777,M,2000-08-16,Addis Ababa,Postpaid,49.0,28.62,1,Yes
+CUST-00949,F,1974-07-14,Bahir Dar,Postpaid,,33.98,0,No
+CUST-00850,M,1975-01-26,Hawassa,Prepaid,37.0,15.09,0,No
+CUST-00895,F,1969-03-03,Addis Ababa,Prepaid,8.0,17.11,1,No
+CUST-00228,M,1979-09-19,Addis Ababa,Prepaid,24.0,19.82,1,Yes
+CUST-01143,F,1998-02-07,Gonder,Postpaid,19.0,29.74,0,No
+CUST-00302,F ,1986-03-10,Kinshasa,Prepaid,,17.64,0,No
+CUST-00855,M,2008-03-02,Kinshasa,Prepaid,12.0,23.05,1,Yes
+CUST-00276,M,1967-06-05,Lubumbashi,Prepaid,31.0,15.59,1,No
+CUST-00127,male,1989-07-05,lubumbashi,Postpaid,,37.88,1,No
+CUST-00406,,1992-08-08,Bahir Dar,Prepaid,31.0,26.91,0,No
+CUST-00776,M,2007-12-09,Gondar,Prepaid,39.0,20.72,0,No
+CUST-00822,M,1996-01-14,Addis Ababa,Postpaid,,37.13,1,No
+CUST-00712,M,1961-12-04,Addis Ababa,Prepaid,15.0,17.03,1,No
+CUST-00766,M,2008-02-15,Kinshasa,Prepaid,33.0,20.03,0,No
+CUST-00684,F,1985-06-13,Goma,Postpaid,9.0,47.28,1,No
+CUST-00750,F,1996-06-04,Gondar,Prepaid,47.0,25.81,2,No
+CUST-01146,M,1994-02-21,Lubumbashi,Prepaid,63.0,13.76,0,No
+CUST-00037,M,1975-06-03,Kinshasa,Prepaid,4.0,17.4,0,No
+CUST-00140,M,1983-08-15,Kinshasa,Prepaid,61.0,12.28,1,No
+CUST-00304,M,1993-03-01,Kisangani,Postpaid,92.0,40.5,1,No
+CUST-00268,m,1970-03-06,Kinshasa,Prepaid,34.0,13.54,1,No
+CUST-00835,M,1991-11-04,Addis Ababa,Pre-paid,-7.0,10.43,0,No
+CUST-00534,M,1987-12-08,Addis Ababa,Postpaid,80.0,28.7,0,No
+CUST-00546,F,1974-05-01,Goma,Prepaid,50.0,18.18,3,No
+CUST-00213,F,1985-02-05,Kinshasa,Prepaid,50.0,9.77,1,Yes
+CUST-00897,M,1978-07-12,Kinshasa,Postpaid,51.0,25.16,0,No
+CUST-00469,M,2000-02-10,Kinshasa,Postpaid,38.0,32.52,0,No
+CUST-00199,F,,Kinshasa,Postpaid,82.0,36.03,2,No
+CUST-01049,M,1981-11-05,Gondar,Prepaid,43.0,20.52,0,No
+CUST-00868,F,1998-08-17,Addis Ababa,Postpaid,71.0,46.8,0,No
+CUST-00673,Female,1998-11-09,Hawassa,Postpaid,80.0,59.78,0,No
+CUST-00917,M,1981-12-15,Kinshasa,Postpaid,35.0,35.31,0,No
+CUST-00528,F,2007-11-09,Hawassa,Prepaid,47.0,15.2,1,Yes
+CUST-00676,F,1976-11-14,Lubumbashi,Postpaid,85.0,40.71,1,No
+CUST-01075,F,1977-01-03,Gondar,Prepaid,3.0,24.66,3,Yes
+CUST-00815,M,1962-07-10,Kinshasa,Prepaid,51.0,19.86,0,No
+CUST-00242,M,2007-04-08,Addis Ababa,Postpaid,66.0,24.71,0,No
+CUST-00343,M,1994-11-04,Gondar,Prepaid,61.0,29.02,2,Yes
+CUST-00550,M,1982-12-26,Goma,Postpaid,11.0,29.11,1,Yes
+CUST-00387, M,2008-01-26,Addis Ababa,Prepaid,12.0,14.51,0,No
+CUST-01125,Male,1968-03-10,Goma,Prepaid,57.0,13.58,1,No
+CUST-00967,F,1983-06-02,Hawassa,Prepaid,66.0,16.64,1,No
+CUST-00207,F,1975-08-15,Kinshasa,Prepaid,48.0,13.75,1,No
+CUST-00296,female,1993-04-10,Bahir Dar,PREPAID,39.0,19.71,0,No
+CUST-00696,M,1985-02-10,Kisangani,Prepaid,63.0,12.81,1,No
+CUST-01092,F,1970-09-01,Addis Ababa,Prepaid,70.0,29.63,1,No
+CUST-00074,F,1997-01-23,Kinshasa,Prepaid,67.0,17.1,2,No
+CUST-00606,F,,Addis Ababa,Postpaid,61.0,32.76,0,No
+CUST-00105,F,1983-09-02,Addis Ababa,Prepaid,38.0,16.07,1,No
+CUST-00996,F,1990-10-02,Goma,Postpaid,28.0,35.0,1,No
+CUST-01026,M,1984-10-09,Lubumbashi,Prepaid,3.0,27.02,2,No
+CUST-01193,M,2000-06-22,Bahir Dar,Postpaid,44.0,38.34,0,No
+CUST-00017,M,1970-11-06,Addis Ababa,Prepaid,55.0,14.21,1,No
+CUST-00440,F,2008-05-18,Addis Ababa,Prepaid,26.0,16.46,2,Yes
+CUST-00092,female,1968-02-19,Addis Ababa,Pre-paid,62.0,26.01,1,No
+CUST-00089,M,1988-03-05,Kinshasa,Prepaid,64.0,11.77,1,No
+CUST-01059,M,,Kisangani,Prepaid,39.0,24.14,1,No
+CUST-00909,M,2002-08-22,Kinshasa ,Prepaid,34.0,16.11,2,No
+CUST-00451,M,2002-12-27,Kinshasa,Prepaid,52.0,20.22,0,No
+CUST-00718,F ,1969-05-17,Kinshasa,Prepaid,23.0,17.35,1,No
+CUST-00103,F,1984-05-15,Kinshasa,Postpaid,29.0,39.03,3,Yes
+CUST-00239,F,1991-08-15,Kinshasa,Postpaid,62.0,28.91,2,No
+CUST-00069,M,1985-04-17,Kinshasa,Prepaid,2.0,21.75,0,No
+CUST-00943,F,1997-02-19,Kinshasa,Prepaid,15.0,24.94,3,Yes
+CUST-00247,Female,1984-12-22,Addis Ababa,Postpaid,-12.0,35.28,1,No
+CUST-00939,F,1980-12-20,Bahir Dar,Prepaid,39.0,,0,No
+CUST-00012,Female,2008-05-05,Bahir Dar,Postpaid,20.0,34.61,0,No
+CUST-00158,M,2008-02-10,Addis Ababa,Prepaid,19.0,13.99,2,Yes
+CUST-00480,F,1998-12-28,Lubumbashi,Prepaid,2.0,56.83,1,Yes
+CUST-00839,F,2003-06-16,Lubumbashi,Prepaid,32.0,40.69,1,No
+CUST-00646,F,2008-03-04,Gondar,Postpaid,19.0,34.3,1,No
+CUST-00006,M,1988-06-04,Hawassa,Prepaid,66.0,12.97,0,No
+CUST-01099,,1996-07-18,Gondar,Prepaid,18.0,19.42,0,No
+CUST-00872,M,1980-01-04,KINSHASA,Prepaid,63.0,15.01,2,No
+CUST-00966,M,1990-06-16,Goma,Prepaid,53.0,18.81,0,No
+CUST-00019,F,1981-10-21,Gondar,Prepaid,60.0,17.98,0,No
+CUST-01018,F,2007-08-18,Gondar,Postpaid,19.0,46.42,0,No
+CUST-00122,M,1969-10-21,Addis Ababa,Prepaid,71.0,18.12,0,No
+CUST-00947,M,1973-11-29,Addis Ababa,Postpaid,18.0,31.18,0,Yes
+CUST-00662,F,1983-11-07,Bahir Dar,Prepaid,63.0,20.77,1,No
+CUST-01017,M,1963-11-19,Addis Ababa,Prepaid,12.0,17.78,1,Yes
+CUST-00275,M,1995-09-09,ADDIS ABABA,Prepaid,29.0,11.87,1,No
+CUST-00434,F,1990-04-09,Gondar,Postpaid,86.0,33.35,0,No
+CUST-00812,M,1981-12-06,Kinshasa,Prepaid,42.0,,2,Yes
+CUST-01151,M,1970-12-29,Kinshasa,Postpaid,14.0,38.15,3,No
+CUST-00312,M,1986-05-24,Lubumbashi,Prepaid,44.0,16.2,1,No
+CUST-01135,M,2002-03-28,Hawassa,Prepaid,61.0,29.18,1,No
+CUST-01147,F,1981-05-03,Addis Ababa,Prepaid,8.0,19.72,0,No
+CUST-00781,F ,1993-01-25,Kinshasa,Postpaid,47.0,30.63,1,No
+CUST-00547,F,1997-09-03,Lubumbashi,Prepaid,33.0,40.05,1,No
+CUST-00182,M,1991-01-08,Bahir Dar,Post-paid,31.0,45.78,1,Yes
+CUST-00185,F,1989-08-25,ADDIS ABABA,Prepaid,37.0,17.64,1,No
+CUST-00407,F ,,Kinshasa,Prepaid,60.0,31.39,2,No
+CUST-00720,F,1980-10-27,Hawassa,Prepaid,10.0,30.77,0,No
+CUST-01024,M,1979-06-05,Kisangani,Prepaid,61.0,18.46,0,No
+CUST-00607,M,2003-04-06,Gondar,PREPAID,41.0,18.7,1,No
+CUST-00693,F,1973-01-19,Kinshasa,Postpaid,40.0,29.84,0,No
+CUST-00521,M,1958-05-19,Gondar,POSTPAID,21.0,45.72,3,No
+CUST-00866,F,1985-03-03,Bahir Dar,Prepaid,18.0,18.93,1,No
+CUST-01004,M,2007-09-21,Kinshasa,Postpaid,56.0,36.11,1,No
+CUST-00381,F,2008-03-05,Addis Ababa,Prepaid,41.0,,2,No
+CUST-00428,M,1978-08-31,Gonder,Prepaid,70.0,19.95,0,No
+CUST-00079,F ,1994-04-03,Addis Ababa,Prepaid,3.0,11.95,0,No
+CUST-01010,M,2005-09-01,Goma,Prepaid,37.0,26.13,1,No
+CUST-01199,M,1997-03-07,Kinshasa,Postpaid,31.0,30.98,0,Yes
+CUST-00608,M,1984-06-16,Kinshasa,Prepaid,25.0,15.82,2,Yes
+CUST-01077,F,1985-09-03,Kisangani,POSTPAID,73.0,,1,No
+CUST-01105,M,2003-11-02,Kinshasa,Prepaid,41.0,18.27,1,No
+CUST-01065,female,1994-04-05,,Postpaid,12.0,36.58,0,No
+CUST-00959,M,1998-03-18,Kisangani,Prepaid,15.0,24.12,1,Yes
+CUST-00560,F,2000-07-24,Kisangani,Postpaid,68.0,29.19,0,No
+CUST-00847,M,1994-02-22,Lubumbashi,Prepaid,8.0,15.96,2,No
+CUST-00691,M,1988-07-11,Kinshasa,Postpaid,85.0,39.43,0,No
+CUST-01180,female,1984-06-28,Kinshasa,PREPAID,31.0,20.51,0,No
+CUST-01133,f,,Kinshasa,Prepaid,40.0,15.24,1,No
+CUST-00437,M,1990-01-03,Kinshasa,Prepaid,34.0,16.2,0,No
+CUST-00491,F,1992-08-01,Addis Ababa,Prepaid,31.0,14.48,1,No
+CUST-01095,M,1987-09-10,addis ababa,Prepaid,69.0,15.82,0,No
+CUST-01114,M,2002-12-07,Bahir Dar,Postpaid,15.0,9999.0,0,No
+CUST-00070,M,1961-01-20,Goma,Prepaid,21.0,19.71,0,No
+CUST-00809,M,2001-10-16,Kisangani,Prepaid,,36.37,0,No
+CUST-00012,Female,2008-05-05,Bahir Dar,Postpaid,20.0,34.61,0,No
+CUST-00145,F,1989-02-26,Goma,Prepaid,18.0,19.99,0,No
+CUST-00918,M,1983-08-21,Kinshasa,Prepaid,62.0,19.96,1,No
+CUST-00640,,1997-04-12,Gondar,Prepaid,32.0,26.09,0,No
+CUST-00177,F,2007-10-09,Goma,Prepaid,10.0,28.87,1,No
+CUST-00995,F,1993-03-27,Bahir Dar,Postpaid,64.0,44.08,0,No
+CUST-00441,F,1999-12-17,Gondar,Postpaid,,34.8,0,Yes
+CUST-00522,M,1988-07-02,Lubumbashi,Prepaid,10.0,12.79,4,No
+CUST-01005,M,2004-03-01,addis ababa,Postpaid,7.0,43.31,1,No
+CUST-00144,F,1988-12-04,Addis Ababa,Prepaid,70.0,9.1,0,No
+CUST-00754,F,1992-01-18,Goma,Prepaid,2.0,15.76,0,No
+CUST-00520,F,1987-02-18,Gondar,Prepaid,72.0,14.26,1,No
+CUST-00823,M,1988-08-20,Kinshasa,Postpaid,15.0,34.37,1,No
+CUST-00429,M,1971-07-14,Kinshasa,Postpaid,96.0,38.81,0,No
+CUST-00613,F ,1991-10-14,Hawassa,Postpaid,27.0,35.4,1,No
+CUST-01033, M,1987-01-08,Kisangani,Postpaid,,39.48,1,No
+CUST-00157,F,1981-06-16,Kinshasa,Prepaid,35.0,20.47,1,No
+CUST-00540,F,1983-11-19,Gondar,Prepaid,12.0,18.13,1,No
+CUST-00462,F,1992-07-29,Kinshasa ,Prepaid,33.0,16.42,0,No
+CUST-00577,female,2000-05-23,Bahir Dar,Prepaid,54.0,23.31,1,No
+CUST-00256,M,,Addis Ababa,Post-paid,39.0,40.31,0,No
+CUST-00980,F,2008-06-15,Kinshasa,Postpaid,33.0,39.48,1,No
+CUST-01007,F,1990-10-11,bahir dar,Prepaid,69.0,27.52,2,No
+CUST-00561,M,2008-05-31,Kinshasa,Postpaid,64.0,28.82,0,No
+CUST-00209,F,1989-07-07,Kinshasa,Prepaid,63.0,12.91,0,Yes
+CUST-00911,M,1986-12-29,Addis Ababa,Postpaid,93.0,33.11,1,No
+CUST-00002,F,1990-03-01,goma,Postpaid,72.0,39.75,0,No
+CUST-00270,M,2006-06-19,Kinshasa,Prepaid,25.0,32.73,2,No
+CUST-00266,f,2008-02-16,Kinshasa,Post-paid,66.0,30.04,2,No
+CUST-00915,M,1989-11-11,Hawassa,Prepaid,48.0,19.13,1,No
+CUST-00231,F,2007-11-04,Kinshasa,prepaid,59.0,19.79,1,No
+CUST-01009,M,1974-03-24,Addis Ababa,Prepaid,3.0,17.64,0,Yes
+CUST-01198,M,2000-11-02,Addis Ababa,Postpaid,17.0,33.84,0,No
+CUST-00865,M,1961-10-06,Kinshasa,Pre-paid,26.0,10.65,1,Yes
+CUST-01067,F,1987-02-09,Lubumbashi,Prepaid,55.0,11.59,0,No
+CUST-00874,Female,1966-07-16,Lubumbashi,Prepaid,29.0,19.21,1,No
+CUST-01086,M,1988-03-29,Addis Ababa,Postpaid,74.0,31.22,0,No
+CUST-00399,F,2007-09-19,Goma,Prepaid,60.0,13.93,0,No
+CUST-01165,F,1966-03-01,KINSHASA,Postpaid,96.0,31.71,1,No
+CUST-00046,M,1987-01-12,Gondar,Prepaid,10.0,20.52,3,Yes
+CUST-00162,M,1980-03-04,Bahir Dar,Prepaid,30.0,10.04,0,No
+CUST-00992,F,2003-02-25,Addis Ababa,Prepaid,7.0,20.16,1,No
+CUST-00728,F,2000-02-26,Kinshasa,Prepaid,12.0,24.33,0,Yes
+CUST-00630,M,2007-08-09,Gonder,Prepaid,36.0,34.79,1,No
+CUST-00289,F,1974-09-23,kisangani,Pre-paid,,19.96,1,No
+CUST-01060,M,1983-08-07,Addis Ababa,Postpaid,34.0,23.81,2,No
+CUST-01188,M,1984-09-05,Hawassa,Prepaid,,14.69,0,No
+CUST-00576,F,1988-03-11,Kisangani,Postpaid,11.0,32.72,0,Yes
+CUST-00851,F,1982-12-23,Kinshasa,POSTPAID,91.0,38.44,0,No
+CUST-00912,F,2007-11-21,Bahir Dar,Postpaid,13.0,38.49,0,No
+CUST-01101,F,2008-03-23,KINSHASA,Prepaid,,21.79,0,No
+CUST-00933,F,1968-10-03,Lubumbashi,Prepaid,49.0,19.51,1,No
+CUST-00248,F,1981-04-03,Lubumbashi,Postpaid,36.0,37.93,0,Yes
+CUST-00477,F,1993-04-08,Goma,Prepaid,45.0,16.08,0,No
+CUST-00086,F,1955-04-11,Kinshasa,Prepaid,46.0,13.63,0,No
+CUST-00470,Female,1998-03-22,Kisangani,Prepaid,3.0,24.04,1,Yes
+CUST-00226,M,1999-11-26,Bahir Dar,Prepaid,56.0,16.13,0,No
+CUST-00775,M,1995-02-25,Kinshasa,Prepaid,45.0,17.76,1,Yes
+CUST-00332,M,1950-11-18,,Prepaid,72.0,16.22,2,No
+CUST-00234,M,,Addis Ababa,Prepaid,58.0,22.17,0,No
+CUST-00589,F,1993-09-19,kinshasa,Prepaid,19.0,11.77,2,No
+CUST-00476,F,2003-02-25,Lubumbashi,Prepaid,,19.07,2,Yes
+CUST-00600,F,1998-01-07,Addis Ababa,Prepaid,34.0,19.09,1,No
+CUST-00422,M,1982-04-02,Kinshasa,Prepaid,13.0,18.42,2,No
+CUST-00183,F,2004-04-22,Kisangani,Prepaid,18.0,29.92,0,No
+CUST-00989,M,1998-09-23,Lubumbashi,Prepaid,,20.04,0,No
+CUST-01001,M,1978-02-03,Kinshasa,Prepaid,37.0,25.66,1,No
+CUST-00050,F,1966-06-22,Kinshasa,Prepaid,59.0,12.92,0,No
+CUST-01140, M,1990-05-08,Addis Ababa,prepaid,12.0,13.78,2,No
+CUST-01030,F,1988-10-30,Lubumbashi,POSTPAID,39.0,39.69,0,No
+CUST-00530,M,,Lubumbashi,Prepaid,21.0,16.18,1,Yes
+CUST-00487,M,1985-01-08,Goma,Prepaid,48.0,,1,No
+CUST-00498,F,1965-01-29,Addis Ababa,Prepaid,29.0,13.92,0,No
+CUST-00107,F,2001-05-22,Goma,Postpaid,80.0,44.52,1,No
+CUST-00444,M,2001-03-22,Kinshasa,Prepaid,-8.0,15.56,1,No
+CUST-00647,M,1981-12-20,Kinshasa,Prepaid,31.0,16.88,2,No
+CUST-01037,M,1998-12-19,Lubumbashi,Prepaid,7.0,23.85,0,No
+CUST-00727,M,2004-03-25,Kinshasa,Prepaid,34.0,18.05,1,No
+CUST-00191,F,1992-02-19,Bahir Dar,Postpaid,86.0,41.04,1,No
+CUST-00283,F,1977-02-01,Kinshasa,Prepaid,17.0,18.49,3,No
+CUST-00030,M,1998-05-12,Addis Ababa,Postpaid,54.0,46.0,0,No
+CUST-00170,M,1984-07-30,Hawassa,Postpaid,19.0,46.32,0,No
+CUST-01002,F,1991-02-20,Goma,Post-paid,30.0,28.08,0,No
+CUST-00101,Male,1971-10-19,Bahir Dar,Prepaid,68.0,31.55,1,No
+CUST-00198,F,1987-09-17,Bahir Dar,Prepaid,53.0,13.12,1,No
+CUST-00496,F,1984-11-30,Kisangani,Prepaid,20.0,21.23,0,No
+CUST-00648,F,2007-11-28,Kisangani,Prepaid,68.0,18.95,0,No
+CUST-00988,F ,1977-07-29,KINSHASA,Postpaid,80.0,34.58,1,No
+CUST-00045,M,1978-12-23,Gondar,Prepaid,68.0,17.68,2,No
+CUST-00711,M,1983-03-08,Hawassa,Prepaid,29.0,16.67,0,No
+CUST-00374,F,1998-07-30,Lubumbashi,Prepaid,33.0,12.07,0,No
+CUST-00679,F,1970-07-21,Kinshasa,Prepaid,24.0,17.69,2,No
+CUST-00567,F,1987-09-08,Addis Ababa,Prepaid,26.0,15.35,1,No
+CUST-00848,F,1997-01-27,Addis Ababa,Postpaid,52.0,38.97,1,No
+CUST-00461,M,1985-04-15,Addis Ababa,Prepaid,52.0,15.65,1,No
+CUST-00040,male,1993-05-16,Addis Ababa,Postpaid,21.0,31.57,0,No
+CUST-00435,F,1998-08-09,Kinshasa,Prepaid,14.0,23.36,1,Yes
+CUST-00974,M,1993-05-30,Bahir Dar,Prepaid,70.0,21.59,0,No
+CUST-01008,M,1987-10-31,Lubumbashi,PREPAID,43.0,16.11,1,No
+CUST-00457, M,1985-08-04,Hawassa,Prepaid,48.0,13.72,0,No
+CUST-00261,F,2002-04-14,Kinshasa,Postpaid,90.0,37.13,0,No
+CUST-00036,M,2005-10-07,Kinshasa,Postpaid,58.0,31.87,1,No
+CUST-00828,M,1996-04-18,Kinshasa,Prepaid,34.0,20.99,0,No
+CUST-00310,f,1992-07-30,Kinshasa,Prepaid,45.0,33.25,0,No
+CUST-00277,M,1994-04-30,Lubumbashi,Prepaid,41.0,12.56,0,No
+CUST-00637,M,1983-07-08,Addis Ababa,Prepaid,8.0,13.85,0,No
+CUST-00655,F,1974-01-04,Gondar,Prepaid,10.0,11.64,1,Yes
+CUST-00623,F,2003-03-05,Hawassa,Prepaid,64.0,22.55,0,No
+CUST-00845,F ,1983-07-03,Kinshasa,Prepaid,54.0,19.07,2,No
+CUST-00394,M,2008-06-28,Addis Ababa,POSTPAID,44.0,29.53,3,Yes
+CUST-00108,F,1973-10-20,Kinshasa,Postpaid,19.0,27.55,1,No
+CUST-00350,M,2003-10-18,Kinshasa,Prepaid,3.0,26.45,0,No
+CUST-00525,M,1988-06-25,Kinshasa,Prepaid,23.0,26.13,1,Yes
+CUST-00785,F,1994-07-24,Hawassa,Prepaid,21.0,20.51,1,No
+CUST-00048,M,1990-11-12,Kinshasa,Prepaid,42.0,12.0,1,No
+CUST-00204,M,1985-05-05,Kinshasa,Postpaid,,59.64,0,No
+CUST-00022,M,1994-02-06,Lubumbashi,Prepaid,39.0,13.81,1,No
+CUST-00403,Female,1986-04-05,Addis Ababa,Prepaid,7.0,19.8,0,Yes
+CUST-01108,M,1977-04-22,Lubumbashi,Postpaid,40.0,38.03,0,No
+CUST-01155,M,2008-05-21,Kisangani,Prepaid,30.0,20.04,5,No
+CUST-00990,F,1967-01-22,ADDIS ABABA,Prepaid,37.0,12.3,3,No
+CUST-00742,M,1973-04-29,Kinshasa,Prepaid,15.0,10.58,0,No
+CUST-01148,f,1999-05-02,Gondar,POSTPAID,83.0,35.35,1,No
+CUST-00034,F,1981-04-18,Lubumbashi,Prepaid,32.0,19.36,0,No
+CUST-00788,F,1997-06-29,Lubumbashi,Postpaid,28.0,36.46,1,Yes
+CUST-00924,M,2001-11-30,Kisangani,Postpaid,76.0,36.96,1,No
+CUST-01044,M,2006-07-27,Addis Ababa,Prepaid,28.0,20.72,2,No
+CUST-01181,F,1978-07-29,Addis Ababa,Postpaid,17.0,23.47,1,No
+CUST-00580,male,2007-12-11,Lubumbashi,Postpaid,86.0,31.53,0,No
+CUST-00482,F,1991-07-07,,Prepaid,3.0,18.99,0,No
+CUST-00932,F,1989-05-28,Lubumbashi,Prepaid,43.0,16.07,1,No
+CUST-00357,F,1996-06-02,Addis Ababa,Postpaid,77.0,28.89,0,No
+CUST-00760,female,1993-08-02,Goma,Prepaid,69.0,25.65,0,No
+CUST-00093,F,1977-11-24,Goma,Prepaid,5.0,26.12,1,No
+CUST-01176,M,1985-01-03,Addis Ababa,Prepaid,20.0,16.01,1,No
+CUST-00804,F,1946-11-14,Addis Ababa,Prepaid,28.0,23.18,2,No
+CUST-00746,female,1973-06-11,Goma,Prepaid,70.0,18.16,1,No
+CUST-00280,M,1990-08-16,Gondar,Prepaid,31.0,18.52,2,No
+CUST-00765,F,1969-04-03,Bahir Dar,Prepaid,7.0,24.4,1,No
+CUST-00605,F,1997-12-21,Hawassa,Prepaid,20.0,,2,No
+CUST-00734,F,1968-03-29,Lubumbashi,Prepaid,12.0,11.82,2,No
+CUST-00401,F,1993-03-10,Lubumbashi,Postpaid,84.0,31.23,1,No
+CUST-00258,M,1981-01-04,Kinshasa,Prepaid,25.0,15.47,0,No
+CUST-00945,M,1984-06-17,Goma,Prepaid,65.0,18.34,1,No
+CUST-01097,,1994-08-05,Kinshasa,Prepaid,44.0,30.79,1,Yes
+CUST-01162,M,1977-10-08,Addis Ababa,Prepaid,71.0,13.12,0,No
+CUST-00495,F,1984-01-31,ADDIS ABABA,Postpaid,53.0,46.75,0,No
+CUST-00773,F,1991-01-01,Addis Ababa,Prepaid,9.0,12.46,0,Yes
+CUST-00551,F,2000-10-23,Goma,Pre-paid,3.0,23.69,2,No
+CUST-00202,M,,Hawassa,Prepaid,24.0,25.24,1,No
+CUST-00313,F,1986-01-16,Kinshasa,Prepaid,4.0,22.66,0,No
+CUST-00291,Male,2001-03-12,Gondar,Postpaid,71.0,39.85,1,No
+CUST-00764,M,2002-01-18,Kinshasa,Prepaid,12.0,21.69,2,No
+CUST-01137,F,,Goma,Prepaid,72.0,24.47,1,No
+CUST-00950,M,1981-04-24,Lubumbashi,Prepaid,43.0,17.48,1,No
+CUST-00184,F,2006-02-26,Lubumbashi,Prepaid,23.0,21.0,1,No
+CUST-01177,F,1984-09-25,Goma,Postpaid,72.0,34.7,0,No
+CUST-01069,F,1993-06-15,Kinshasa,Prepaid,45.0,30.02,1,No
+CUST-01031,M,2007-09-26,Addis Ababa,Prepaid,69.0,19.48,2,No
+CUST-00251,female,1975-10-29,Addis Ababa,Postpaid,32.0,44.21,1,Yes
+CUST-00824,M,1991-11-05,Addis Ababa,Prepaid,12.0,14.76,3,Yes
+CUST-01100,F,1966-04-23,Kinshasa,Postpaid,36.0,34.43,0,No
+CUST-00941,female,1998-05-02,Kinshasa,Prepaid,67.0,21.31,2,No
+CUST-00392,M,2004-06-21,Kinshasa,Prepaid,32.0,25.84,0,No
+CUST-01093,F,2005-04-18,Kinshasa,Postpaid,88.0,34.33,0,No
+CUST-01192,F,,Lubumbashi,Prepaid,51.0,13.25,0,No
+CUST-00905,F,1973-04-26,Hawassa,Prepaid,66.0,16.19,2,No
+CUST-00731,F,1986-04-15,Lubumbashi,Prepaid,39.0,35.33,0,No
+CUST-00555,M,1992-01-28,Kinshasa,Prepaid,24.0,45.42,1,No
+CUST-00367,M,1983-09-18,Addis Ababa,Pre-paid,25.0,27.01,0,Yes
+CUST-00346,M,1978-09-21,Addis Ababa,Postpaid,11.0,35.12,1,No
+CUST-00536,F,1990-03-15,Kinshasa,Prepaid,36.0,22.42,1,No
+CUST-00815,M,1962-07-10,Kinshasa,Prepaid,51.0,19.86,0,No
+CUST-00920,M,1976-10-30,Addis Ababa,Prepaid,12.0,35.29,0,Yes
+CUST-00212,F,1980-04-23,Addis Ababa,Postpaid,6.0,38.39,0,No
+CUST-00503,M,1993-06-01,Bahir Dar,Prepaid,15.0,24.99,1,Yes
+CUST-00538,M,1997-06-22,Kinshasa,Prepaid,38.0,35.15,2,No
+CUST-01152,F,1977-09-05,Bahir Dar,Prepaid,1.0,22.91,0,No
+CUST-00176,M,,Kinshasa,Pre-paid,27.0,28.15,0,No
